@@ -1,0 +1,879 @@
+{
+  "updatedAt": "2026-12-09",
+  "count": 97,
+  "items": [
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "figma.com",
+      "url": "https://figma.com/",
+      "summary": "产品设计的默认画布。"
+    },
+    {
+      "id": "framer",
+      "name": "Framer",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "framer.com",
+      "url": "https://www.framer.com/",
+      "summary": "直接设计并发布真实网站。"
+    },
+    {
+      "id": "rive",
+      "name": "Rive",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "rive.app",
+      "url": "https://rive.app/",
+      "summary": "可直接上线到产品中的交互动效工具。"
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "paper.design",
+      "url": "https://paper.design/",
+      "summary": "更纯粹、安静的界面设计画布。"
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "penpot.app",
+      "url": "https://penpot.app/",
+      "summary": "贴近代码的开源设计工具。"
+    },
+    {
+      "id": "stitch",
+      "name": "Stitch",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "stitch.google.com",
+      "url": "https://stitch.google.com/",
+      "summary": "Google 推出的 AI UI 生成器。"
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "lucide.dev",
+      "url": "https://lucide.dev/",
+      "summary": "现代 Web 产品和 AI 编程默认的开源 SVG 图标库，风格极简克制。"
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor Icons",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "phosphoricons.com",
+      "url": "https://phosphoricons.com/",
+      "summary": "9,000+ 图标，每个图标提供 6 种字重与风格。"
+    },
+    {
+      "id": "remix-icon",
+      "name": "Remix Icon",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "remixicon.com",
+      "url": "https://remixicon.com/",
+      "summary": "3,200+ 中性克制的开源图标，线性与填充双风格配对完整。"
+    },
+    {
+      "id": "radix-icons",
+      "name": "Radix Icons",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "radix-ui.com",
+      "url": "https://www.radix-ui.com/icons",
+      "summary": "Radix 团队打造的 15px 极简图标，适合高信息密度界面。"
+    },
+    {
+      "id": "lordicon",
+      "name": "Lordicon",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "lordicon.com",
+      "url": "https://lordicon.com/",
+      "summary": "2,000+ 基于 Lottie 的动态图标，可自定义触发交互与配色。"
+    },
+    {
+      "id": "mosso",
+      "name": "Mosso",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "mosso.app",
+      "url": "https://mosso.app/",
+      "summary": "免费的可交互动态图标库，支持悬停与点击触发，可导出 Lottie 或视频。"
+    },
+    {
+      "id": "fontshare",
+      "name": "Fontshare",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "fontshare.com",
+      "url": "https://www.fontshare.com/",
+      "summary": "来自 Indian Type Foundry 的高质量免费字体库。"
+    },
+    {
+      "id": "fonts-in-use",
+      "name": "Fonts In Use",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "fontsinuse.com",
+      "url": "https://fontsinuse.com/",
+      "summary": "展示字体在真实项目中的应用案例。"
+    },
+    {
+      "id": "free-faces",
+      "name": "Free Faces",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "freefaces.gallery",
+      "url": "https://www.freefaces.gallery/",
+      "summary": "精选有品味的免费字体画廊。"
+    },
+    {
+      "id": "uncut",
+      "name": "UNCUT",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "uncut.wtf",
+      "url": "https://uncut.wtf/",
+      "summary": "独立字体库，通常提供免费试用。"
+    },
+    {
+      "id": "oklch",
+      "name": "OKLCH Color Picker",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "oklch.com",
+      "url": "https://oklch.com/",
+      "summary": "符合人眼感知的色彩选择器。"
+    },
+    {
+      "id": "color-review",
+      "name": "Color.review",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "color.review",
+      "url": "https://color.review/",
+      "summary": "无需表格即可快速检查色彩对比度。"
+    },
+    {
+      "id": "easings-net",
+      "name": "Easing Functions",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "easings.net",
+      "url": "https://easings.net/",
+      "summary": "设计师和开发者必备的缓动曲线速查表。"
+    },
+    {
+      "id": "easing-editor",
+      "name": "Easing Editor",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "animejs.com",
+      "url": "https://animejs.com/easing-editor",
+      "summary": "可视化调整缓动曲线并复制 CSS 代码。"
+    },
+    {
+      "id": "easing-gradients",
+      "name": "Easing Gradients",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "larsenwork.com",
+      "url": "https://larsenwork.com/easing-gradients/",
+      "summary": "避免色带断层与灰暗过渡的平滑渐变工具。"
+    },
+    {
+      "id": "svgomg",
+      "name": "SVGOMG",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "jakearchibald.github.io",
+      "url": "https://jakearchibald.github.io/svgomg/",
+      "summary": "上线前清理和压缩 SVG 文件。"
+    },
+    {
+      "id": "ray-so",
+      "name": "Ray.so",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "ray.so",
+      "url": "https://ray.so/",
+      "summary": "一键生成精美的代码截图。"
+    },
+    {
+      "id": "ui-camera",
+      "name": "ui.camera",
+      "category": "design",
+      "categoryZh": "设计素材",
+      "host": "ui.camera",
+      "url": "https://ui.camera/",
+      "summary": "录制看起来像原生一样丝滑的界面演示视频。"
+    },
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "ui.shadcn.com",
+      "url": "https://ui.shadcn.com/",
+      "summary": "复制粘贴即可完全掌控的组件库。"
+    },
+    {
+      "id": "21st",
+      "name": "21st.dev",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "21st.dev",
+      "url": "https://21st.dev/",
+      "summary": "持续更新的现代 UI 模块目录。"
+    },
+    {
+      "id": "component-gallery",
+      "name": "Component Gallery",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "component.gallery",
+      "url": "https://component.gallery/",
+      "summary": "展示真实设计系统如何命名和构建 UI 组件。"
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion Primitives",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "motion-primitives.com",
+      "url": "https://motion-primitives.com/",
+      "summary": "富有质感的网页动效模式。"
+    },
+    {
+      "id": "react-bits",
+      "name": "React Bits",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "reactbits.dev",
+      "url": "https://www.reactbits.dev/",
+      "summary": "附带源码的 React 动效组件。"
+    },
+    {
+      "id": "fancy-components",
+      "name": "Fancy Components",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "fancycomponents.dev",
+      "url": "https://www.fancycomponents.dev/",
+      "summary": "更炫酷、开箱即改（fork）的 UI 组件。"
+    },
+    {
+      "id": "number-flow",
+      "name": "NumberFlow",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "number-flow.barvian.me",
+      "url": "https://number-flow.barvian.me/",
+      "summary": "让数字拥有丝滑、有表现力的动态过渡效果。"
+    },
+    {
+      "id": "framer-university",
+      "name": "Framer University",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "framer.university",
+      "url": "https://framer.university/resources",
+      "summary": "面向 Framer 的组件资源与教程。"
+    },
+    {
+      "id": "base-ui",
+      "name": "Base UI",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "base-ui.com",
+      "url": "https://base-ui.com/",
+      "summary": "由 Radix、Floating UI 和 MUI 核心作者联合打造的无样式底层原语库，shadcn/ui 新项目的默认底层。"
+    },
+    {
+      "id": "magic-ui",
+      "name": "Magic UI",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "magicui.design",
+      "url": "https://magicui.design/",
+      "summary": "150+ 免费开源动效组件库，直接叠加在 shadcn/ui 之上，支持 MCP。"
+    },
+    {
+      "id": "aceternity-ui",
+      "name": "Aceternity UI",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "ui.aceternity.com",
+      "url": "https://ui.aceternity.com/",
+      "summary": "基于 Tailwind CSS 和 Motion 的 200+ 复制即用组件与落地页区块。"
+    },
+    {
+      "id": "coss-ui",
+      "name": "coss ui",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "coss.com",
+      "url": "https://coss.com/ui",
+      "summary": "由 Origin UI 合并演进而来，基于 Base UI 加 Tailwind 的界面微件。"
+    },
+    {
+      "id": "kibo-ui",
+      "name": "Kibo UI",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "kibo-ui.com",
+      "url": "https://www.kibo-ui.com/",
+      "summary": "专门填补 shadcn/ui 空白的细分场景组件库。"
+    },
+    {
+      "id": "heroui",
+      "name": "HeroUI",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "heroui.com",
+      "url": "https://www.heroui.com/",
+      "summary": "原 NextUI，基于 React Aria 和 Tailwind CSS v4，支持 Web、React Native 与 MCP。"
+    },
+    {
+      "id": "untitled-ui-react",
+      "name": "Untitled UI React",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "untitledui.com",
+      "url": "https://www.untitledui.com/react",
+      "summary": "知名 Figma 设计系统 Untitled UI 的官方 React 代码库，基于 Tailwind v4 与 React Aria，支持 CLI 复制源码。"
+    },
+    {
+      "id": "tweakcn",
+      "name": "TweakCN",
+      "category": "components",
+      "categoryZh": "组件库",
+      "host": "tweakcn.com",
+      "url": "https://tweakcn.com/",
+      "summary": "面向 Tailwind 和 shadcn 生态的可视化主题样式微调工具。"
+    },
+    {
+      "id": "jitter",
+      "name": "Jitter",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "jitter.video",
+      "url": "https://jitter.video/",
+      "summary": "浏览器端的动效设计工具。"
+    },
+    {
+      "id": "lottie-creator",
+      "name": "Lottie Creator",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "lottiefiles.com",
+      "url": "https://lottiefiles.com/lottie-creator",
+      "summary": "用于产品 UI 的轻量级动画制作工具。"
+    },
+    {
+      "id": "lottielab",
+      "name": "Lottielab",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "lottielab.com",
+      "url": "https://www.lottielab.com/",
+      "summary": "现代化的 Lottie 动画编辑器。"
+    },
+    {
+      "id": "cavalry",
+      "name": "Cavalry",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "cavalry.studio",
+      "url": "https://cavalry.studio/",
+      "summary": "面向专业需求的程序化动效工具。"
+    },
+    {
+      "id": "theatre-js",
+      "name": "Theatre.js",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "theatrejs.com",
+      "url": "https://www.theatrejs.com/",
+      "summary": "用于制作交互动效的时间轴工具。"
+    },
+    {
+      "id": "unicorn-studio",
+      "name": "Unicorn Studio",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "unicorn.studio",
+      "url": "https://www.unicorn.studio/",
+      "summary": "无需图形学背景也能制作 WebGL 场景。"
+    },
+    {
+      "id": "shadertoy",
+      "name": "Shadertoy",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "shadertoy.com",
+      "url": "https://www.shadertoy.com/",
+      "summary": "片元着色器（Fragment Shader）的在线实验场。"
+    },
+    {
+      "id": "touchdesigner",
+      "name": "TouchDesigner",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "derivative.ca",
+      "url": "https://derivative.ca/",
+      "summary": "用于互动装置艺术的节点式视觉编程工具。"
+    },
+    {
+      "id": "cables",
+      "name": "cables",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "cables.gl",
+      "url": "https://cables.gl/",
+      "summary": "浏览器端的节点式 WebGL 创作工具。"
+    },
+    {
+      "id": "nodes-io",
+      "name": "Nodes",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "nodes.io",
+      "url": "https://nodes.io/",
+      "summary": "面向创意工具开发的节点式编程环境。"
+    },
+    {
+      "id": "spline",
+      "name": "Spline",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "spline.design",
+      "url": "https://spline.design/",
+      "summary": "足够友好、适合产品设计的 3D 工具。"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "blender.org",
+      "url": "https://www.blender.org/",
+      "summary": "依然无可匹敌的开源 3D 创作套件。"
+    },
+    {
+      "id": "bezi",
+      "name": "Bezi",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "bezi.com",
+      "url": "https://www.bezi.com/",
+      "summary": "面向产品团队的协作式 3D 设计工具。"
+    },
+    {
+      "id": "womp",
+      "name": "Womp",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "womp.com",
+      "url": "https://womp.com/",
+      "summary": "在浏览器中进行 3D 雕刻建模。"
+    },
+    {
+      "id": "houdini",
+      "name": "Houdini",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "sidefx.com",
+      "url": "https://www.sidefx.com/",
+      "summary": "满足硬核专业需求的程序化 3D 软件。"
+    },
+    {
+      "id": "luma-ai",
+      "name": "Luma AI",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "lumalabs.ai",
+      "url": "https://lumalabs.ai/interactive-scenes",
+      "summary": "拍摄现实空间即可生成 3D 场景。"
+    },
+    {
+      "id": "polycam",
+      "name": "Polycam",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "poly.cam",
+      "url": "https://poly.cam/",
+      "summary": "手机端的 LiDAR 与摄影测量扫描工具。"
+    },
+    {
+      "id": "supersplat",
+      "name": "SuperSplat",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "superspl.at",
+      "url": "https://superspl.at/editor",
+      "summary": "在浏览器中编辑高斯泼溅（Gaussian Splat）3D 模型。"
+    },
+    {
+      "id": "needle-viewer",
+      "name": "Needle Viewer",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "viewer.needle.tools",
+      "url": "https://viewer.needle.tools/",
+      "summary": "拖入 glTF 文件即可即时预览。"
+    },
+    {
+      "id": "gltfjsx",
+      "name": "gltfjsx",
+      "category": "motion3d",
+      "categoryZh": "动效 3D",
+      "host": "github.com",
+      "url": "https://github.com/pmndrs/gltfjsx",
+      "summary": "将 glTF 模型转换为 React Three Fiber 代码。"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "cursor.com",
+      "url": "https://www.cursor.com/",
+      "summary": "大多数设计工程师都在用的代码编辑器。"
+    },
+    {
+      "id": "v0",
+      "name": "v0",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "v0.app",
+      "url": "https://v0.app/",
+      "summary": "通过提示词生成可直接上线的 React UI 代码。"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "claude.com",
+      "url": "https://claude.com/product/claude-code",
+      "summary": "终端里的 Agentic 编程工具。"
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "cline.bot",
+      "url": "https://cline.bot/",
+      "summary": "集成在 IDE 中的自主编程智能体。"
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "openai.com",
+      "url": "https://openai.com/codex/",
+      "summary": "OpenAI 推出的编程智能体。"
+    },
+    {
+      "id": "devin-desktop",
+      "name": "Devin Desktop",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "devin.ai",
+      "url": "https://devin.ai/desktop",
+      "summary": "智能体 IDE，前身为 Windsurf。"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "zed.dev",
+      "url": "https://zed.dev/agentic",
+      "summary": "内置 AI 智能体的极速代码编辑器。"
+    },
+    {
+      "id": "skills-sh",
+      "name": "Skills",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "skills.sh",
+      "url": "https://skills.sh/",
+      "summary": "可复用、可分享的智能体技能库。"
+    },
+    {
+      "id": "flowstep",
+      "name": "Flowstep",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "flowstep.ai",
+      "url": "https://flowstep.ai/",
+      "summary": "面向设计工程师的 AI 工具，单条提示词生成多屏 UI 与基于真实组件库的代码。"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "lovable.dev",
+      "url": "https://lovable.dev/",
+      "summary": "浏览器端的全栈原型与 UI 生成工具。"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt.new",
+      "category": "aiDev",
+      "categoryZh": "AI 编程",
+      "host": "bolt.new",
+      "url": "https://bolt.new/",
+      "summary": "浏览器端的全栈原型与 UI 生成工具。"
+    },
+    {
+      "id": "screen-studio",
+      "name": "Screen Studio",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "screen.studio",
+      "url": "https://screen.studio/",
+      "summary": "几乎无需折腾时间轴就能做出精致产品演示视频。"
+    },
+    {
+      "id": "recordly",
+      "name": "Recordly",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "recordly.dev",
+      "url": "https://recordly.dev/",
+      "summary": "快速录制产品发布演示的录屏工具。"
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "obsproject.com",
+      "url": "https://obsproject.com/",
+      "summary": "大家仍在使用的开源录屏与推流软件。"
+    },
+    {
+      "id": "sharex",
+      "name": "ShareX",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "getsharex.com",
+      "url": "https://getsharex.com/",
+      "summary": "集截图、录 GIF 和一键上传于一身的工具。"
+    },
+    {
+      "id": "davinci-resolve",
+      "name": "DaVinci Resolve",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "blackmagicdesign.com",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "summary": "免费且专业的调色与视频剪辑软件。"
+    },
+    {
+      "id": "opencut",
+      "name": "OpenCut",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "opencut.app",
+      "url": "https://opencut.app/",
+      "summary": "简洁的开源视频编辑器。"
+    },
+    {
+      "id": "losslesscut",
+      "name": "LosslessCut",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "losslesscut.app",
+      "url": "https://losslesscut.app/",
+      "summary": "无需重新编码即可无损裁剪视频。"
+    },
+    {
+      "id": "parsec",
+      "name": "Parsec",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "parsec.app",
+      "url": "https://parsec.app/",
+      "summary": "低延迟的远程桌面串流工具。"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "elevenlabs.io",
+      "url": "https://elevenlabs.io/",
+      "summary": "听起来完全不像机械 Demo 的逼真 AI 语音合成。"
+    },
+    {
+      "id": "splice",
+      "name": "Splice",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "splice.com",
+      "url": "https://splice.com/features/sounds",
+      "summary": "为产品注入灵动反馈的音效素材库。"
+    },
+    {
+      "id": "raycast",
+      "name": "Raycast",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "raycast.com",
+      "url": "https://www.raycast.com/",
+      "summary": "能替代你一半效率工具箱的快捷启动器。"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "linear.app",
+      "url": "https://linear.app/",
+      "summary": "极具产品质感的问题追踪与项目管理工具。"
+    },
+    {
+      "id": "eagle",
+      "name": "Eagle",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "en.eagle.cool",
+      "url": "https://en.eagle.cool/",
+      "summary": "专门用于管理截图与设计灵感的素材库。"
+    },
+    {
+      "id": "arena",
+      "name": "Are.na",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "are.na",
+      "url": "https://www.are.na/",
+      "summary": "慢节奏、注重深度思考的视觉灵感收集平台。"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "obsidian.md",
+      "url": "https://obsidian.md/",
+      "summary": "能产生复利效应的本地化笔记软件。"
+    },
+    {
+      "id": "affine",
+      "name": "AFFiNE",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "affine.pro",
+      "url": "https://affine.pro/",
+      "summary": "集文档与白板画布于一体的协作工具。"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "excalidraw.com",
+      "url": "https://excalidraw.com/",
+      "summary": "不喧宾夺主的手绘风图表绘制工具。"
+    },
+    {
+      "id": "tldraw",
+      "name": "tldraw",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "tldraw.com",
+      "url": "https://www.tldraw.com/",
+      "summary": "在网页端体验宛如原生的画布 SDK。"
+    },
+    {
+      "id": "figjam",
+      "name": "FigJam",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "figma.com",
+      "url": "https://www.figma.com/figjam/",
+      "summary": "紧邻设计稿的在线协作白板。"
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "miro.com",
+      "url": "https://miro.com/",
+      "summary": "团队早已熟知的工作坊协作白板。"
+    },
+    {
+      "id": "allume",
+      "name": "Allume",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "allume.com",
+      "url": "https://allume.com/",
+      "summary": "iPad 上用于发散思考的空间笔记工具。"
+    },
+    {
+      "id": "claude-cowork",
+      "name": "Claude Cowork",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "claude.com",
+      "url": "https://claude.com/product/cowork",
+      "summary": "直接基于你本地文件协作的 Claude 工具。"
+    },
+    {
+      "id": "granola",
+      "name": "Granola",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "granola.ai",
+      "url": "https://www.granola.ai/",
+      "summary": "顺手不折腾的会议纪要工具。"
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "warp.dev",
+      "url": "https://www.warp.dev/",
+      "summary": "拥有现代编辑器体验的终端工具。"
+    },
+    {
+      "id": "wispr-flow",
+      "name": "Wispr Flow",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "wisprflow.ai",
+      "url": "https://wisprflow.ai/",
+      "summary": "能保留你原本语气的语音转文字工具。"
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "category": "mediaWork",
+      "categoryZh": "录屏效率",
+      "host": "localsend.org",
+      "url": "https://localsend.org/",
+      "summary": "全平台通用的隔空投送。"
+    }
+  ]
+}

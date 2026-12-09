@@ -1,0 +1,23 @@
+# Awesome Design for Agents
+
+This repository is a local-first design reference library containing **778 tagged UI & motion inspirations**, **50 open-source Design Agent Skills**, and **97 Design Engineering Tools**.
+
+## How to Search & Use References
+
+1. **Search the lightweight index first** instead of scanning all 778 files:
+   ```bash
+   node scripts/search.mjs "<keyword>" [--category motion|product|web|branding|3d|illustration|print] [--limit 10]
+   ```
+   Or inspect `data/index.json` directly. Each entry includes `id`, `title`, `category`, `creator`, `tags`, `tagsZh`, `summary`, and `file`.
+
+2. **Read the matching Markdown card** (e.g. `inspirations/motion/3602c4a166ebcab6.md`):
+   - Use **Prompt for AI Agents (English)** or **Agent 复刻提示词（中文）** as your structural spec.
+   - Apply the **Design Highlights**, **Techniques**, and **Design Vocabulary** (exact motion durations, easing curves, layout transitions, and visual hierarchy).
+   - Actively check **Pitfalls to Avoid** before finalizing your implementation.
+
+3. **Browse curated Skills & Tools**:
+   - `data/skills.json` / `catalog/skills.md` for open-source design engineering skills.
+   - `data/tools.json` / `catalog/tools.md` for libraries, motion tools, and references.
+
+4. **Need live MCP access or full style systems?**
+   - See [spacedesign.art/mcp](https://spacedesign.art/mcp/) for live SpaceDesign MCP integration (including 115 full interactive Web & APP `DESIGN.md` style systems).

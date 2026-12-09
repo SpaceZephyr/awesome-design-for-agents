@@ -1,0 +1,506 @@
+{
+  "updatedAt": "2026-12-09",
+  "count": 50,
+  "items": [
+    {
+      "id": "frontend-design",
+      "name": "frontend-design",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "summary": "在写代码前先确立清晰的视觉风格，让界面彻底摆脱模板感。"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "ui-ux-pro-max",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Next Level Builder",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "提供庞大的设计风格、配色方案与字体搭配库作为起点。"
+    },
+    {
+      "id": "design-taste-frontend",
+      "name": "design-taste-frontend",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Leon Lin",
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "summary": "从文案到间距全面把关，让网站远离千篇一律的 AI 味。"
+    },
+    {
+      "id": "impeccable",
+      "name": "impeccable",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Paul Bakaus",
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "summary": "一站式负责界面的塑形、评审、打磨与动效设计。"
+    },
+    {
+      "id": "emil-design-eng",
+      "name": "emil-design-eng",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Emil Kowalski",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng",
+      "summary": "以 Emil Kowalski 的标准审视打磨度，覆盖组件细节到动效表现。"
+    },
+    {
+      "id": "hallmark",
+      "name": "hallmark",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Hassan El Mghari",
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "summary": "赋予新页面克制而有章法的视觉呈现，一眼看出经过精心设计。"
+    },
+    {
+      "id": "baseline-ui",
+      "name": "baseline-ui",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Julien Thibeaut",
+      "repo": "ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills/tree/main/skills/baseline-ui",
+      "summary": "针对粗糙的 UI 代码进行快速清理，优化间距、层级与排版。"
+    },
+    {
+      "id": "antislop-ui",
+      "name": "antislop-ui",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Miqdad Badjuber",
+      "repo": "miqdadbadjuber/anti-slop",
+      "url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-ui",
+      "summary": "在色彩、布局、组件和动效上避开常见的 AI 生成套路。"
+    },
+    {
+      "id": "no-ai-design-slop",
+      "name": "no-ai-design-slop",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Meng To",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/ui/no-ai-design-slop",
+      "summary": "识别并剔除那些让设计看起来像机器生成的默认选项。"
+    },
+    {
+      "id": "interface-design",
+      "name": "interface-design",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Oyindamola Akinleye",
+      "repo": "Dammyjay93/interface-design",
+      "url": "https://github.com/Dammyjay93/interface-design",
+      "summary": "专为仪表盘、设置页等高密度产品界面打造的精细化设计指南。"
+    },
+    {
+      "id": "make-interfaces-feel-better",
+      "name": "make-interfaces-feel-better",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Jakub Krehel",
+      "repo": "jakubkrehel/make-interfaces-feel-better",
+      "url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+      "summary": "通过细微的工程实现细节，让界面拥有完整的精致感。"
+    },
+    {
+      "id": "animate",
+      "name": "animate",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Emil Kowalski",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/animate",
+      "summary": "先判断元素是否该动，再选择合适的缓动曲线并编写实现代码。"
+    },
+    {
+      "id": "apple-design",
+      "name": "apple-design",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Emil Kowalski",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/apple-design",
+      "summary": "将 Apple 流畅、符合物理直觉的动效与手势理念引入 Web 端。"
+    },
+    {
+      "id": "gestures",
+      "name": "gestures",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Emil Kowalski",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/gestures",
+      "summary": "打造跟手、贴合指尖反馈的拖拽与滑动交互。"
+    },
+    {
+      "id": "interaction-design",
+      "name": "interaction-design",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Seth Hobson",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/interaction-design",
+      "summary": "用微交互、过渡效果与状态反馈提升界面的精致度。"
+    },
+    {
+      "id": "react-view-transitions",
+      "name": "vercel-react-view-transitions",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Vercel Labs",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions",
+      "summary": "借助 View Transition API，在 React 中实现原生质感的页面过渡。"
+    },
+    {
+      "id": "gsap-scrolltrigger",
+      "name": "gsap-scrolltrigger",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "GreenSock",
+      "repo": "greensock/gsap-skills",
+      "url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-scrolltrigger",
+      "summary": "滚动联动动效、元素固定（pinning）与进度擦洗（scrubbing）官方指南。"
+    },
+    {
+      "id": "gsap-core",
+      "name": "gsap-core",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "GreenSock",
+      "repo": "greensock/gsap-skills",
+      "url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-core",
+      "summary": "补间动画、缓动曲线、交错动画及减弱动态效果的官方核心指南。"
+    },
+    {
+      "id": "gsap-plugins",
+      "name": "gsap-plugins",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "GreenSock",
+      "repo": "greensock/gsap-skills",
+      "url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-plugins",
+      "summary": "Flip、Draggable、SplitText 等 GSAP 官方插件使用指南。"
+    },
+    {
+      "id": "fixing-motion-performance",
+      "name": "fixing-motion-performance",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Julien Thibeaut",
+      "repo": "ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills/tree/main/skills/fixing-motion-performance",
+      "summary": "定位并修复动画卡顿问题，涵盖布局抖动到重度模糊开销。"
+    },
+    {
+      "id": "scroll-craft",
+      "name": "scroll-craft",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Nate Herk",
+      "repo": "nateherkai/scroll-craft",
+      "url": "https://github.com/nateherkai/scroll-craft",
+      "summary": "围绕一个高光时刻，构建以滚动驱动的落地页体验。"
+    },
+    {
+      "id": "motion-design",
+      "name": "motion-design",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "LottieFiles",
+      "repo": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "summary": "提供时机、缓动与编排法则，做出富有情感的动画。"
+    },
+    {
+      "id": "algorithmic-art",
+      "name": "algorithmic-art",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "summary": "用代码生成艺术作品，支持调整参数并用相同随机种子复现。"
+    },
+    {
+      "id": "canvas-design",
+      "name": "canvas-design",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "summary": "以设计理念为驱动，创作可导出为 PNG 或 PDF 的海报与视觉作品。"
+    },
+    {
+      "id": "anatomy",
+      "name": "anatomy",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Ryan",
+      "repo": "wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "summary": "将技术概念绘制成精细的等距视角（Isometric）SVG 拆解图。"
+    },
+    {
+      "id": "shader-dev",
+      "name": "shader-dev",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "MiniMax",
+      "repo": "MiniMax-AI/skills",
+      "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/shader-dev",
+      "summary": "涵盖光线步进（Ray Marching）、流体到粒子系统的着色器技术。"
+    },
+    {
+      "id": "add-shader-cursor-trail",
+      "name": "add-shader-cursor-trail",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Meng To",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/add-shader-cursor-trail",
+      "summary": "在首屏（Hero）区域实现跟随光标闪烁的半色调拖尾特效。"
+    },
+    {
+      "id": "build-threejs-scroll-worlds",
+      "name": "build-threejs-scroll-worlds",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Meng To",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/build-threejs-scroll-worlds",
+      "summary": "打造随页面滚动而穿梭其中的沉浸式 3D 场景。"
+    },
+    {
+      "id": "shaders-cursor-ripples",
+      "name": "shaders-cursor-ripples",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Meng To",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/shaders-cursor-ripples",
+      "summary": "在图片上生成跟随鼠标移动的流体涟漪效果。"
+    },
+    {
+      "id": "ambient-section-particles",
+      "name": "ambient-section-particles",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "Meng To",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/ambient-section-particles",
+      "summary": "为页面区块叠加一层轻盈飘落的花瓣、雪花或星火粒子。"
+    },
+    {
+      "id": "threejs-shaders",
+      "name": "threejs-shaders",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "CloudAI-X",
+      "repo": "CloudAI-X/threejs-skills",
+      "url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-shaders",
+      "summary": "面向 Three.js 的自定义 GLSL 着色器开发，从 uniform 变量到材质扩展。"
+    },
+    {
+      "id": "threejs-postprocessing",
+      "name": "threejs-postprocessing",
+      "category": "motion",
+      "categoryZh": "动效与特效",
+      "author": "CloudAI-X",
+      "repo": "CloudAI-X/threejs-skills",
+      "url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-postprocessing",
+      "summary": "为 Three.js 场景添加泛光、模糊等后期屏幕特效。"
+    },
+    {
+      "id": "break-ui",
+      "name": "break-ui",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Emil Kowalski",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui",
+      "summary": "向组件注入极端边界数据（如超长名称、空列表）进行压力测试。"
+    },
+    {
+      "id": "web-design-guidelines",
+      "name": "web-design-guidelines",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Vercel Labs",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+      "summary": "对照详尽的界面规范清单，逐行检查 UI 代码。"
+    },
+    {
+      "id": "interface-review",
+      "name": "interface-review",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Jakub Krehel",
+      "repo": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills/tree/main/skills/interface-review",
+      "summary": "在代码合并前，揪出改动悄悄引入的 UI 回归问题。"
+    },
+    {
+      "id": "improve-ui",
+      "name": "improve-ui",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Julien Thibeaut",
+      "repo": "ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills/tree/main/skills/improve-ui",
+      "summary": "审查线上产品界面，并在保留原有风格的前提下输出修复方案。"
+    },
+    {
+      "id": "audit-ai-design-slop",
+      "name": "audit-ai-design-slop",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Meng To",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/ui/audit-ai-design-slop",
+      "summary": "审查网站或设计稿中的 AI 生成陈词滥调与常见 UI 缺陷。"
+    },
+    {
+      "id": "web-quality-audit",
+      "name": "web-quality-audit",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Addy Osmani",
+      "repo": "addyosmani/web-quality-skills",
+      "url": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit",
+      "summary": "从性能速度、无障碍、SEO 等维度全面审计网站质量。"
+    },
+    {
+      "id": "responsive-design",
+      "name": "responsive-design",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Seth Hobson",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/responsive-design",
+      "summary": "让组件从手机到宽屏桌面都能顺滑重排，适配各种屏幕尺寸。"
+    },
+    {
+      "id": "visual-design-foundations",
+      "name": "visual-design-foundations",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Seth Hobson",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/visual-design-foundations",
+      "summary": "夯实字体、色彩、间距与图标基础，搭建稳固的视觉系统。"
+    },
+    {
+      "id": "better-layout",
+      "name": "better-layout",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Jakub Krehel",
+      "repo": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills/tree/main/skills/better-layout",
+      "summary": "在布局缩放调整时，始终保持元素分组与对齐关系的严谨。"
+    },
+    {
+      "id": "antislop-layoutmobile",
+      "name": "antislop-layoutmobile",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Miqdad Badjuber",
+      "repo": "miqdadbadjuber/anti-slop",
+      "url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-layoutmobile",
+      "summary": "确保从移动端到桌面端的网格、溢出控制与点击热区都合理可靠。"
+    },
+    {
+      "id": "agency-grid-layout-minimal",
+      "name": "agency-grid-layout-minimal",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Meng To",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/agency-grid-layout-minimal",
+      "summary": "工作室风格的严谨编辑网格，搭配大号字体与克制的小标签。"
+    },
+    {
+      "id": "accessibility-compliance",
+      "name": "accessibility-compliance",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Seth Hobson",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/accessibility-compliance",
+      "summary": "构建符合 WCAG 2.2 标准、兼容辅助技术的无障碍界面。"
+    },
+    {
+      "id": "wcag-audit-patterns",
+      "name": "wcag-audit-patterns",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Seth Hobson",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents/tree/main/plugins/accessibility-compliance/skills/wcag-audit-patterns",
+      "summary": "结合自动化与人工检测的 WCAG 2.2 审计方案，并附带修复建议。"
+    },
+    {
+      "id": "fixing-accessibility",
+      "name": "fixing-accessibility",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Julien Thibeaut",
+      "repo": "ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills/tree/main/skills/fixing-accessibility",
+      "summary": "修补阻碍键盘导航与屏幕阅读器使用的 HTML 语义缺口。"
+    },
+    {
+      "id": "accessibility",
+      "name": "accessibility",
+      "category": "quality",
+      "categoryZh": "审查与无障碍",
+      "author": "Addy Osmani",
+      "repo": "addyosmani/web-quality-skills",
+      "url": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/accessibility",
+      "summary": "对照 WCAG 2.2 标准审计页面，并直接修复发现的问题。"
+    },
+    {
+      "id": "theme-factory",
+      "name": "theme-factory",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+      "summary": "内置 10 套现成主题，让幻灯片、文档与网页保持统一的视觉风格。"
+    },
+    {
+      "id": "better-colors",
+      "name": "better-colors",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Jakub Krehel",
+      "repo": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills/tree/main/skills/better-colors",
+      "summary": "完整的色彩工作流：生成调色板、命名 Design Token 并测试对比度。"
+    },
+    {
+      "id": "better-typography",
+      "name": "better-typography",
+      "category": "visual",
+      "categoryZh": "审美与风格",
+      "author": "Jakub Krehel",
+      "repo": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills/tree/main/skills/better-typography",
+      "summary": "精准拿捏从换行断句到引号样式的每一处文字排版细节。"
+    }
+  ]
+}
