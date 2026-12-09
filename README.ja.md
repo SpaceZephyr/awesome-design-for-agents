@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://spacedesign.art/"><img src="assets/cover.png" alt="awesome-design-for-agents — Curated by spacedesign.art" width="100%" /></a>
+<a href="https://spacedesign.art/"><img src="assets/cover.jpg" alt="awesome-design-for-agents — Curated by spacedesign.art" width="100%" /></a>
 
 <br/>
 
@@ -25,22 +25,22 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="inspirations/product/5c9261ff8450d5af.md"><img src="assets/demos/5c9261ff8450d5af.gif" alt="Onboarding View Transition" width="300" /></a><br/>
-      <b><a href="inspirations/product/5c9261ff8450d5af.md">Onboarding View Transition</a></b><br/>
-      <sub>by <a href="https://x.com/emilkowalski/status/2130351007544619146">@emilkowalski</a> · <a href="https://spacedesign.art/card/inspiration/5c9261ff8450d5af">HD動画</a></sub><br/>
-      <sub><code>onboarding</code> <code>view transition</code> <code>retro monitor</code></sub>
+      <a href="inspirations/motion/70219d3b364c0099.md"><img src="assets/demos/70219d3b364c0099.gif" alt="SwiftUI CD Flip" width="300" /></a><br/>
+      <b><a href="inspirations/motion/70219d3b364c0099.md">SwiftUI CD Flip</a></b><br/>
+      <sub>by <a href="https://x.com/TrninhHuy1/status/2129561056393728491">@TrninhHuy1</a> · <a href="https://spacedesign.art/card/inspiration/70219d3b364c0099">HD動画</a></sub><br/>
+      <sub><code>3D flip</code> <code>iridescent gradient</code> <code>angular outline</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/product/c052cb8cc023dbda.md"><img src="assets/demos/c052cb8cc023dbda.gif" alt="Rex Multiplexing Interface" width="300" /></a><br/>
-      <b><a href="inspirations/product/c052cb8cc023dbda.md">Rex Multiplexing Interface</a></b><br/>
-      <sub>by <a href="https://x.com/spottedinprod/status/2130332960624935212">@spottedinprod</a> · <a href="https://spacedesign.art/card/inspiration/c052cb8cc023dbda">HD動画</a></sub><br/>
-      <sub><code>session grouping</code> <code>device switcher</code> <code>terminal log</code></sub>
+      <a href="inspirations/product/737eca889431ea5b.md"><img src="assets/demos/737eca889431ea5b.gif" alt="Gravity Tags Onboarding" width="300" /></a><br/>
+      <b><a href="inspirations/product/737eca889431ea5b.md">Gravity Tags Onboarding</a></b><br/>
+      <sub>by <a href="https://x.com/nativecookdev/status/2129577505447383425">@nativecookdev</a> · <a href="https://spacedesign.art/card/inspiration/737eca889431ea5b">HD動画</a></sub><br/>
+      <sub><code>product mockup</code> <code>Dynamic Island</code> <code>gravity animation</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/product/06b119681dfc9664.md"><img src="assets/demos/06b119681dfc9664.gif" alt="Talk To Your Data" width="300" /></a><br/>
-      <b><a href="inspirations/product/06b119681dfc9664.md">Talk To Your Data</a></b><br/>
-      <sub>by <a href="https://x.com/Nomandsign/status/2130306141393735701">@Nomandsign</a> · <a href="https://spacedesign.art/card/inspiration/06b119681dfc9664">HD動画</a></sub><br/>
-      <sub><code>chat with data</code> <code>split pane</code> <code>suggested prompt</code></sub>
+      <a href="inspirations/product/7443199f5cb72e37.md"><img src="assets/demos/7443199f5cb72e37.gif" alt="Prompted Onboarding Flow" width="300" /></a><br/>
+      <b><a href="inspirations/product/7443199f5cb72e37.md">Prompted Onboarding Flow</a></b><br/>
+      <sub>by <a href="https://x.com/kevserctk/status/2127746427853926472">@kevserctk</a> · <a href="https://spacedesign.art/card/inspiration/7443199f5cb72e37">HD動画</a></sub><br/>
+      <sub><code>linear gradient</code> <code>Gaussian blur</code> <code>safe area</code></sub>
     </td>
   </tr>
 </table>
@@ -58,16 +58,16 @@
       <sub><code>display type</code> <code>curriculum list</code> <code>grid system</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/web/f59da05675bbb9d4.md"><img src="assets/demos/f59da05675bbb9d4.gif" alt="Knitted Interactive Background" width="300" /></a><br/>
-      <b><a href="inspirations/web/f59da05675bbb9d4.md">Knitted Interactive Background</a></b><br/>
-      <sub>by <a href="https://x.com/davidhaz/status/2129849561338323398">@davidhaz</a> · <a href="https://spacedesign.art/card/inspiration/f59da05675bbb9d4">HD動画</a></sub><br/>
-      <sub><code>knit texture</code> <code>macro</code> <code>fuzz</code></sub>
+      <a href="inspirations/web/9d785e070baa0ae2.md"><img src="assets/demos/9d785e070baa0ae2.gif" alt="Alive Feature Cards" width="300" /></a><br/>
+      <b><a href="inspirations/web/9d785e070baa0ae2.md">Alive Feature Cards</a></b><br/>
+      <sub>by <a href="https://x.com/bestdesignsonx/status/2129848397012062553">@bestdesignsonx</a> · <a href="https://spacedesign.art/card/inspiration/9d785e070baa0ae2">HD動画</a></sub><br/>
+      <sub><code>feature card</code> <code>dot matrix</code> <code>hexagonal grid</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/web/1ff78da9625549bf.md"><img src="assets/demos/1ff78da9625549bf.gif" alt="Contributions Graph Motion" width="300" /></a><br/>
-      <b><a href="inspirations/web/1ff78da9625549bf.md">Contributions Graph Motion</a></b><br/>
-      <sub>by <a href="https://x.com/shedsgns/status/2129908786966012227">@shedsgns</a> · <a href="https://spacedesign.art/card/inspiration/1ff78da9625549bf">HD動画</a></sub><br/>
-      <sub><code>contribution graph</code> <code>heatmap</code> <code>pixel typography</code></sub>
+      <a href="inspirations/web/3b01699d46f8a38d.md"><img src="assets/demos/3b01699d46f8a38d.gif" alt="Ripple Poppies Portfolio" width="300" /></a><br/>
+      <b><a href="inspirations/web/3b01699d46f8a38d.md">Ripple Poppies Portfolio</a></b><br/>
+      <sub>by <a href="https://x.com/uiuxEra/status/2129561507122053630">@uiuxEra</a> · <a href="https://spacedesign.art/card/inspiration/3b01699d46f8a38d">HD動画</a></sub><br/>
+      <sub><code>Parallax scrolling</code> <code>Fluid typography</code> <code>Frosted glass</code></sub>
     </td>
   </tr>
 </table>
@@ -85,16 +85,16 @@
       <sub><code>interruptible animation</code> <code>layout transition</code> <code>before after compare</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/motion/833df7789f1f0a05.md"><img src="assets/demos/833df7789f1f0a05.gif" alt="Ripple Orb Component" width="300" /></a><br/>
-      <b><a href="inspirations/motion/833df7789f1f0a05.md">Ripple Orb Component</a></b><br/>
-      <sub>by <a href="https://x.com/AdityaSur11/status/2130127726040256791">@AdityaSur11</a> · <a href="https://spacedesign.art/card/inspiration/833df7789f1f0a05">HD動画</a></sub><br/>
-      <sub><code>particle orb</code> <code>status pill</code> <code>dark UI</code></sub>
+      <a href="inspirations/motion/addd52f5b685ad88.md"><img src="assets/demos/addd52f5b685ad88.gif" alt="Liquid Glass Study" width="300" /></a><br/>
+      <b><a href="inspirations/motion/addd52f5b685ad88.md">Liquid Glass Study</a></b><br/>
+      <sub>by <a href="https://x.com/basit_designs/status/2125610169191305467">@basit_designs</a> · <a href="https://spacedesign.art/card/inspiration/addd52f5b685ad88">HD動画</a></sub><br/>
+      <sub><code>poster wall</code> <code>liquid glass</code> <code>soft gradient</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/motion/a26f2294f345d42e.md"><img src="assets/demos/a26f2294f345d42e.gif" alt="Sticky Leaves Residue" width="300" /></a><br/>
-      <b><a href="inspirations/motion/a26f2294f345d42e.md">Sticky Leaves Residue</a></b><br/>
-      <sub>by <a href="https://x.com/Nomandsign/status/2130253231213490179">@Nomandsign</a> · <a href="https://spacedesign.art/card/inspiration/a26f2294f345d42e">HD動画</a></sub><br/>
-      <sub><code>sticky note</code> <code>glue residue</code> <code>dot grid</code></sub>
+      <a href="inspirations/motion/41e7a24fd008c505.md"><img src="assets/demos/41e7a24fd008c505.gif" alt="Glass Navigation Bar" width="300" /></a><br/>
+      <b><a href="inspirations/motion/41e7a24fd008c505.md">Glass Navigation Bar</a></b><br/>
+      <sub>by <a href="https://x.com/bestdesignsonx/status/2129244413352116346">@bestdesignsonx</a> · <a href="https://spacedesign.art/card/inspiration/41e7a24fd008c505">HD動画</a></sub><br/>
+      <sub><code>glassmorphism</code> <code>poured open</code> <code>motion preset</code></sub>
     </td>
   </tr>
 </table>
@@ -106,22 +106,22 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="inspirations/3d/4f00fef8f95f9f94.md"><img src="assets/demos/4f00fef8f95f9f94.gif" alt="Stayeth Not Water Type" width="300" /></a><br/>
-      <b><a href="inspirations/3d/4f00fef8f95f9f94.md">Stayeth Not Water Type</a></b><br/>
-      <sub>by <a href="https://x.com/TONASY99/status/2129890136431411285">@TONASY99</a> · <a href="https://spacedesign.art/card/inspiration/4f00fef8f95f9f94">HD動画</a></sub><br/>
-      <sub><code>kinetic typography</code> <code>condensed bold</code> <code>fluid simulation</code></sub>
+      <a href="inspirations/3d/4f93373c8d8cab90.md"><img src="assets/demos/4f93373c8d8cab90.gif" alt="Pheratech Robot World" width="300" /></a><br/>
+      <b><a href="inspirations/3d/4f93373c8d8cab90.md">Pheratech Robot World</a></b><br/>
+      <sub>by <a href="https://x.com/lusionltd/status/2127454578866368970">@lusionltd</a> · <a href="https://spacedesign.art/card/inspiration/4f93373c8d8cab90">HD動画</a></sub><br/>
+      <sub><code>Hero section</code> <code>Call to action</code> <code>Overlay</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/3d/07fd32f194e856cc.md"><img src="assets/demos/07fd32f194e856cc.gif" alt="Cloud Pasture" width="300" /></a><br/>
-      <b><a href="inspirations/3d/07fd32f194e856cc.md">Cloud Pasture</a></b><br/>
-      <sub>by <a href="https://x.com/qu991221/status/2129483581927944285">@qu991221</a> · <a href="https://spacedesign.art/card/inspiration/07fd32f194e856cc">HD動画</a></sub><br/>
-      <sub><code>Low Poly</code> <code>Point Light</code> <code>Ambient Light</code></sub>
+      <a href="inspirations/3d/9f492dd7eb95df2d.md"><img src="assets/demos/9f492dd7eb95df2d.gif" alt="Shader Kit Teaser" width="300" /></a><br/>
+      <b><a href="inspirations/3d/9f492dd7eb95df2d.md">Shader Kit Teaser</a></b><br/>
+      <sub>by <a href="https://x.com/basit_designs/status/2128543802864599130">@basit_designs</a> · <a href="https://spacedesign.art/card/inspiration/9f492dd7eb95df2d">HD動画</a></sub><br/>
+      <sub><code>Iridescent material</code> <code>Shader</code> <code>Fresnel effect</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/3d/1f0f1eba00e330ba.md"><img src="assets/demos/1f0f1eba00e330ba.gif" alt="CosmicOrb SwiftUI" width="300" /></a><br/>
-      <b><a href="inspirations/3d/1f0f1eba00e330ba.md">CosmicOrb SwiftUI</a></b><br/>
-      <sub>by <a href="https://x.com/protoduct_ai/status/2129422075534450688">@protoduct_ai</a> · <a href="https://spacedesign.art/card/inspiration/1f0f1eba00e330ba">HD動画</a></sub><br/>
-      <sub><code>glassmorphism</code> <code>fresnel effect</code> <code>chromatic dispersion</code></sub>
+      <a href="inspirations/3d/131f49fc33d2fc7f.md"><img src="assets/demos/131f49fc33d2fc7f.gif" alt="Glass Donut Experiments" width="300" /></a><br/>
+      <b><a href="inspirations/3d/131f49fc33d2fc7f.md">Glass Donut Experiments</a></b><br/>
+      <sub>by <a href="https://x.com/davidhaz/status/2128019025645183139">@davidhaz</a> · <a href="https://spacedesign.art/card/inspiration/131f49fc33d2fc7f">HD動画</a></sub><br/>
+      <sub><code>transmission material</code> <code>index of refraction</code> <code>bloom</code></sub>
     </td>
   </tr>
 </table>
@@ -139,16 +139,16 @@
       <sub><code>brand motion</code> <code>ticket motif</code> <code>neon streak</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/branding/c436054a89a411a7.md"><img src="assets/demos/c436054a89a411a7.gif" alt="Creative Branding Cards" width="300" /></a><br/>
-      <b><a href="inspirations/branding/c436054a89a411a7.md">Creative Branding Cards</a></b><br/>
-      <sub>by <a href="https://x.com/basit_designs/status/2129998597647413373">@basit_designs</a> · <a href="https://spacedesign.art/card/inspiration/c436054a89a411a7">HD動画</a></sub><br/>
-      <sub><code>brand card</code> <code>card flip</code> <code>three column features</code></sub>
+      <a href="inspirations/branding/4708807566694ee5.md"><img src="assets/demos/4708807566694ee5.gif" alt="Kin Euphorics Identity" width="300" /></a><br/>
+      <b><a href="inspirations/branding/4708807566694ee5.md">Kin Euphorics Identity</a></b><br/>
+      <sub>by <a href="https://x.com/rebrandgallery/status/2130031159199334581">@rebrandgallery</a> · <a href="https://spacedesign.art/card/inspiration/4708807566694ee5">HD動画</a></sub><br/>
+      <sub><code>hero product shot</code> <code>material contrast</code> <code>dusk scene</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/branding/dec27d707ea4481b.md"><img src="assets/demos/dec27d707ea4481b.gif" alt="Fermat Fashion Identity" width="300" /></a><br/>
-      <b><a href="inspirations/branding/dec27d707ea4481b.md">Fermat Fashion Identity</a></b><br/>
-      <sub>by <a href="https://x.com/TweetsByTBI/status/2128202579335393504">@TweetsByTBI</a> · <a href="https://spacedesign.art/card/inspiration/dec27d707ea4481b">HD動画</a></sub><br/>
-      <sub><code>Halftone pattern</code> <code>Image sampling</code> <code>Control panel</code></sub>
+      <a href="inspirations/branding/d039f5b9d4035751.md"><img src="assets/demos/d039f5b9d4035751.gif" alt="Firmiana Visual Identity" width="300" /></a><br/>
+      <b><a href="inspirations/branding/d039f5b9d4035751.md">Firmiana Visual Identity</a></b><br/>
+      <sub>by <a href="https://x.com/rebrandgallery/status/2128217834379448351">@rebrandgallery</a> · <a href="https://spacedesign.art/card/inspiration/d039f5b9d4035751">HD動画</a></sub><br/>
+      <sub><code>visual identity</code> <code>wordmark</code> <code>geometric sans-serif</code></sub>
     </td>
   </tr>
 </table>

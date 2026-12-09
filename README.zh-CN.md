@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://spacedesign.art/"><img src="assets/cover.png" alt="awesome-design-for-agents — Curated by spacedesign.art" width="100%" /></a>
+<a href="https://spacedesign.art/"><img src="assets/cover.jpg" alt="awesome-design-for-agents — Curated by spacedesign.art" width="100%" /></a>
 
 <br/>
 
@@ -25,22 +25,22 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="inspirations/product/5c9261ff8450d5af.md"><img src="assets/demos/5c9261ff8450d5af.gif" alt="Onboarding View Transition" width="300" /></a><br/>
-      <b><a href="inspirations/product/5c9261ff8450d5af.md">Onboarding View Transition</a></b><br/>
-      <sub>by <a href="https://x.com/emilkowalski/status/2130351007544619146">@emilkowalski</a> · <a href="https://spacedesign.art/card/inspiration/5c9261ff8450d5af">高清视频</a></sub><br/>
-      <sub><code>引导页</code> <code>视图过渡</code> <code>复古显示器</code></sub>
+      <a href="inspirations/motion/70219d3b364c0099.md"><img src="assets/demos/70219d3b364c0099.gif" alt="SwiftUI CD Flip" width="300" /></a><br/>
+      <b><a href="inspirations/motion/70219d3b364c0099.md">SwiftUI CD Flip</a></b><br/>
+      <sub>by <a href="https://x.com/TrninhHuy1/status/2129561056393728491">@TrninhHuy1</a> · <a href="https://spacedesign.art/card/inspiration/70219d3b364c0099">高清视频</a></sub><br/>
+      <sub><code>3D 翻转</code> <code>镭射渐变</code> <code>切角线框</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/product/c052cb8cc023dbda.md"><img src="assets/demos/c052cb8cc023dbda.gif" alt="Rex Multiplexing Interface" width="300" /></a><br/>
-      <b><a href="inspirations/product/c052cb8cc023dbda.md">Rex Multiplexing Interface</a></b><br/>
-      <sub>by <a href="https://x.com/spottedinprod/status/2130332960624935212">@spottedinprod</a> · <a href="https://spacedesign.art/card/inspiration/c052cb8cc023dbda">高清视频</a></sub><br/>
-      <sub><code>会话分组</code> <code>设备切换</code> <code>终端日志</code></sub>
+      <a href="inspirations/product/737eca889431ea5b.md"><img src="assets/demos/737eca889431ea5b.gif" alt="Gravity Tags Onboarding" width="300" /></a><br/>
+      <b><a href="inspirations/product/737eca889431ea5b.md">Gravity Tags Onboarding</a></b><br/>
+      <sub>by <a href="https://x.com/nativecookdev/status/2129577505447383425">@nativecookdev</a> · <a href="https://spacedesign.art/card/inspiration/737eca889431ea5b">高清视频</a></sub><br/>
+      <sub><code>产品样机</code> <code>灵动岛</code> <code>重力动画</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/product/06b119681dfc9664.md"><img src="assets/demos/06b119681dfc9664.gif" alt="Talk To Your Data" width="300" /></a><br/>
-      <b><a href="inspirations/product/06b119681dfc9664.md">Talk To Your Data</a></b><br/>
-      <sub>by <a href="https://x.com/Nomandsign/status/2130306141393735701">@Nomandsign</a> · <a href="https://spacedesign.art/card/inspiration/06b119681dfc9664">高清视频</a></sub><br/>
-      <sub><code>数据对话</code> <code>双栏布局</code> <code>建议问题</code></sub>
+      <a href="inspirations/product/7443199f5cb72e37.md"><img src="assets/demos/7443199f5cb72e37.gif" alt="Prompted Onboarding Flow" width="300" /></a><br/>
+      <b><a href="inspirations/product/7443199f5cb72e37.md">Prompted Onboarding Flow</a></b><br/>
+      <sub>by <a href="https://x.com/kevserctk/status/2127746427853926472">@kevserctk</a> · <a href="https://spacedesign.art/card/inspiration/7443199f5cb72e37">高清视频</a></sub><br/>
+      <sub><code>线性渐变</code> <code>高斯模糊</code> <code>安全区</code></sub>
     </td>
   </tr>
 </table>
@@ -58,16 +58,16 @@
       <sub><code>巨幅字体</code> <code>课程目录</code> <code>网格系统</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/web/f59da05675bbb9d4.md"><img src="assets/demos/f59da05675bbb9d4.gif" alt="Knitted Interactive Background" width="300" /></a><br/>
-      <b><a href="inspirations/web/f59da05675bbb9d4.md">Knitted Interactive Background</a></b><br/>
-      <sub>by <a href="https://x.com/davidhaz/status/2129849561338323398">@davidhaz</a> · <a href="https://spacedesign.art/card/inspiration/f59da05675bbb9d4">高清视频</a></sub><br/>
-      <sub><code>针织纹理</code> <code>微距</code> <code>绒毛</code></sub>
+      <a href="inspirations/web/9d785e070baa0ae2.md"><img src="assets/demos/9d785e070baa0ae2.gif" alt="Alive Feature Cards" width="300" /></a><br/>
+      <b><a href="inspirations/web/9d785e070baa0ae2.md">Alive Feature Cards</a></b><br/>
+      <sub>by <a href="https://x.com/bestdesignsonx/status/2129848397012062553">@bestdesignsonx</a> · <a href="https://spacedesign.art/card/inspiration/9d785e070baa0ae2">高清视频</a></sub><br/>
+      <sub><code>功能卡片</code> <code>点阵</code> <code>六边形网格</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/web/1ff78da9625549bf.md"><img src="assets/demos/1ff78da9625549bf.gif" alt="Contributions Graph Motion" width="300" /></a><br/>
-      <b><a href="inspirations/web/1ff78da9625549bf.md">Contributions Graph Motion</a></b><br/>
-      <sub>by <a href="https://x.com/shedsgns/status/2129908786966012227">@shedsgns</a> · <a href="https://spacedesign.art/card/inspiration/1ff78da9625549bf">高清视频</a></sub><br/>
-      <sub><code>贡献图</code> <code>热力图</code> <code>像素字</code></sub>
+      <a href="inspirations/web/3b01699d46f8a38d.md"><img src="assets/demos/3b01699d46f8a38d.gif" alt="Ripple Poppies Portfolio" width="300" /></a><br/>
+      <b><a href="inspirations/web/3b01699d46f8a38d.md">Ripple Poppies Portfolio</a></b><br/>
+      <sub>by <a href="https://x.com/uiuxEra/status/2129561507122053630">@uiuxEra</a> · <a href="https://spacedesign.art/card/inspiration/3b01699d46f8a38d">高清视频</a></sub><br/>
+      <sub><code>视差滚动</code> <code>流体字号</code> <code>毛玻璃</code></sub>
     </td>
   </tr>
 </table>
@@ -85,16 +85,16 @@
       <sub><code>可中断动画</code> <code>布局过渡</code> <code>对照演示</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/motion/833df7789f1f0a05.md"><img src="assets/demos/833df7789f1f0a05.gif" alt="Ripple Orb Component" width="300" /></a><br/>
-      <b><a href="inspirations/motion/833df7789f1f0a05.md">Ripple Orb Component</a></b><br/>
-      <sub>by <a href="https://x.com/AdityaSur11/status/2130127726040256791">@AdityaSur11</a> · <a href="https://spacedesign.art/card/inspiration/833df7789f1f0a05">高清视频</a></sub><br/>
-      <sub><code>粒子光球</code> <code>状态胶囊</code> <code>暗色界面</code></sub>
+      <a href="inspirations/motion/addd52f5b685ad88.md"><img src="assets/demos/addd52f5b685ad88.gif" alt="Liquid Glass Study" width="300" /></a><br/>
+      <b><a href="inspirations/motion/addd52f5b685ad88.md">Liquid Glass Study</a></b><br/>
+      <sub>by <a href="https://x.com/basit_designs/status/2125610169191305467">@basit_designs</a> · <a href="https://spacedesign.art/card/inspiration/addd52f5b685ad88">高清视频</a></sub><br/>
+      <sub><code>海报墙</code> <code>液态玻璃</code> <code>柔焦渐变</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/motion/a26f2294f345d42e.md"><img src="assets/demos/a26f2294f345d42e.gif" alt="Sticky Leaves Residue" width="300" /></a><br/>
-      <b><a href="inspirations/motion/a26f2294f345d42e.md">Sticky Leaves Residue</a></b><br/>
-      <sub>by <a href="https://x.com/Nomandsign/status/2130253231213490179">@Nomandsign</a> · <a href="https://spacedesign.art/card/inspiration/a26f2294f345d42e">高清视频</a></sub><br/>
-      <sub><code>便利贴</code> <code>胶渍残影</code> <code>点阵画布</code></sub>
+      <a href="inspirations/motion/41e7a24fd008c505.md"><img src="assets/demos/41e7a24fd008c505.gif" alt="Glass Navigation Bar" width="300" /></a><br/>
+      <b><a href="inspirations/motion/41e7a24fd008c505.md">Glass Navigation Bar</a></b><br/>
+      <sub>by <a href="https://x.com/bestdesignsonx/status/2129244413352116346">@bestdesignsonx</a> · <a href="https://spacedesign.art/card/inspiration/41e7a24fd008c505">高清视频</a></sub><br/>
+      <sub><code>玻璃拟态</code> <code>倾泻展开</code> <code>动效预设</code></sub>
     </td>
   </tr>
 </table>
@@ -106,22 +106,22 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="inspirations/3d/4f00fef8f95f9f94.md"><img src="assets/demos/4f00fef8f95f9f94.gif" alt="Stayeth Not Water Type" width="300" /></a><br/>
-      <b><a href="inspirations/3d/4f00fef8f95f9f94.md">Stayeth Not Water Type</a></b><br/>
-      <sub>by <a href="https://x.com/TONASY99/status/2129890136431411285">@TONASY99</a> · <a href="https://spacedesign.art/card/inspiration/4f00fef8f95f9f94">高清视频</a></sub><br/>
-      <sub><code>动态字体</code> <code>压缩粗体</code> <code>流体模拟</code></sub>
+      <a href="inspirations/3d/4f93373c8d8cab90.md"><img src="assets/demos/4f93373c8d8cab90.gif" alt="Pheratech Robot World" width="300" /></a><br/>
+      <b><a href="inspirations/3d/4f93373c8d8cab90.md">Pheratech Robot World</a></b><br/>
+      <sub>by <a href="https://x.com/lusionltd/status/2127454578866368970">@lusionltd</a> · <a href="https://spacedesign.art/card/inspiration/4f93373c8d8cab90">高清视频</a></sub><br/>
+      <sub><code>首屏主视觉</code> <code>行动按钮</code> <code>半透明遮罩</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/3d/07fd32f194e856cc.md"><img src="assets/demos/07fd32f194e856cc.gif" alt="Cloud Pasture" width="300" /></a><br/>
-      <b><a href="inspirations/3d/07fd32f194e856cc.md">Cloud Pasture</a></b><br/>
-      <sub>by <a href="https://x.com/qu991221/status/2129483581927944285">@qu991221</a> · <a href="https://spacedesign.art/card/inspiration/07fd32f194e856cc">高清视频</a></sub><br/>
-      <sub><code>低多边形</code> <code>点光源</code> <code>环境光</code></sub>
+      <a href="inspirations/3d/9f492dd7eb95df2d.md"><img src="assets/demos/9f492dd7eb95df2d.gif" alt="Shader Kit Teaser" width="300" /></a><br/>
+      <b><a href="inspirations/3d/9f492dd7eb95df2d.md">Shader Kit Teaser</a></b><br/>
+      <sub>by <a href="https://x.com/basit_designs/status/2128543802864599130">@basit_designs</a> · <a href="https://spacedesign.art/card/inspiration/9f492dd7eb95df2d">高清视频</a></sub><br/>
+      <sub><code>虹彩材质</code> <code>着色器</code> <code>菲涅耳效应</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/3d/1f0f1eba00e330ba.md"><img src="assets/demos/1f0f1eba00e330ba.gif" alt="CosmicOrb SwiftUI" width="300" /></a><br/>
-      <b><a href="inspirations/3d/1f0f1eba00e330ba.md">CosmicOrb SwiftUI</a></b><br/>
-      <sub>by <a href="https://x.com/protoduct_ai/status/2129422075534450688">@protoduct_ai</a> · <a href="https://spacedesign.art/card/inspiration/1f0f1eba00e330ba">高清视频</a></sub><br/>
-      <sub><code>玻璃拟态</code> <code>菲涅耳效应</code> <code>色散</code></sub>
+      <a href="inspirations/3d/131f49fc33d2fc7f.md"><img src="assets/demos/131f49fc33d2fc7f.gif" alt="Glass Donut Experiments" width="300" /></a><br/>
+      <b><a href="inspirations/3d/131f49fc33d2fc7f.md">Glass Donut Experiments</a></b><br/>
+      <sub>by <a href="https://x.com/davidhaz/status/2128019025645183139">@davidhaz</a> · <a href="https://spacedesign.art/card/inspiration/131f49fc33d2fc7f">高清视频</a></sub><br/>
+      <sub><code>透射材质</code> <code>折射率</code> <code>泛光</code></sub>
     </td>
   </tr>
 </table>
@@ -139,16 +139,16 @@
       <sub><code>品牌动态</code> <code>门票视觉</code> <code>霓虹光效</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/branding/c436054a89a411a7.md"><img src="assets/demos/c436054a89a411a7.gif" alt="Creative Branding Cards" width="300" /></a><br/>
-      <b><a href="inspirations/branding/c436054a89a411a7.md">Creative Branding Cards</a></b><br/>
-      <sub>by <a href="https://x.com/basit_designs/status/2129998597647413373">@basit_designs</a> · <a href="https://spacedesign.art/card/inspiration/c436054a89a411a7">高清视频</a></sub><br/>
-      <sub><code>品牌卡片</code> <code>翻转切换</code> <code>三列介绍</code></sub>
+      <a href="inspirations/branding/4708807566694ee5.md"><img src="assets/demos/4708807566694ee5.gif" alt="Kin Euphorics Identity" width="300" /></a><br/>
+      <b><a href="inspirations/branding/4708807566694ee5.md">Kin Euphorics Identity</a></b><br/>
+      <sub>by <a href="https://x.com/rebrandgallery/status/2130031159199334581">@rebrandgallery</a> · <a href="https://spacedesign.art/card/inspiration/4708807566694ee5">高清视频</a></sub><br/>
+      <sub><code>产品英雄图</code> <code>材质对比</code> <code>暮色场景</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="inspirations/branding/dec27d707ea4481b.md"><img src="assets/demos/dec27d707ea4481b.gif" alt="Fermat Fashion Identity" width="300" /></a><br/>
-      <b><a href="inspirations/branding/dec27d707ea4481b.md">Fermat Fashion Identity</a></b><br/>
-      <sub>by <a href="https://x.com/TweetsByTBI/status/2128202579335393504">@TweetsByTBI</a> · <a href="https://spacedesign.art/card/inspiration/dec27d707ea4481b">高清视频</a></sub><br/>
-      <sub><code>半调图案</code> <code>图像采样</code> <code>参数面板</code></sub>
+      <a href="inspirations/branding/d039f5b9d4035751.md"><img src="assets/demos/d039f5b9d4035751.gif" alt="Firmiana Visual Identity" width="300" /></a><br/>
+      <b><a href="inspirations/branding/d039f5b9d4035751.md">Firmiana Visual Identity</a></b><br/>
+      <sub>by <a href="https://x.com/rebrandgallery/status/2128217834379448351">@rebrandgallery</a> · <a href="https://spacedesign.art/card/inspiration/d039f5b9d4035751">高清视频</a></sub><br/>
+      <sub><code>视觉识别</code> <code>字标</code> <code>几何无衬线字体</code></sub>
     </td>
   </tr>
 </table>
