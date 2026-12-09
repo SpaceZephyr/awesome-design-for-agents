@@ -158,6 +158,24 @@
 
 ---
 
+## 모든 디자인에「디자인 해설 & 프롬프트」제공으로 바로 학습
+
+수록된 **778개 디자인** 모두 감상하고 학습할 수 있도록「어떤 디자인 기법을 썼는지」「왜 완성도가 높은지」「AI Agent에게 바로 복붙할 프롬프트」를 빠짐없이 정리했습니다.
+
+<p align="center">
+  <a href="inspirations/product/519a580167ece2f3.md">
+    <img src="assets/breakdown-preview.jpg" alt="Sipwave Drinks App 디자인 해설 및 프롬프트 예시" width="92%" />
+  </a>
+</p>
+
+- **디자인 기법과 구현 원리**: 타이포그래피 계층, 컬러 절제, 라운드·그림자, 모션 타이밍을 항목별로 분해했습니다.
+- **바로 쓰는 이중 언어 Agent 프롬프트**: Claude Code / Codex / Cursor에 복사해 재현할 수 있는 영문·중문 프롬프트를 제공합니다.
+- **디자인 용어집 & 주의사항**: 전문 UI/모션 용어 해설, 추천 적용 시나리오, 피해야 할 실수, 실습 과제까지 담았습니다.
+
+> 예시 카드 보기: **[Sipwave Drinks App 전체 해설 (Markdown)](inspirations/product/519a580167ece2f3.md)** · **[spacedesign.art에서 열기](https://spacedesign.art/card/inspiration/519a580167ece2f3)**
+
+---
+
 ## 전체 카탈로그
 
 | 카테고리 | 수량 | 커버 갤러리 | 로컬 데이터 |

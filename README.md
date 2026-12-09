@@ -8,7 +8,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[Live GIF Showcase](#live-motion-showcase) · [Full Catalog](#full-catalog) · [Use Locally with Agents](#use-locally-with-your-ai-agent) · [SpaceDesign App & MCP](#spacedesign-full-workbench--mcp) · [Why Open Source](#why-i-open-sourced-this)
+[Live GIF Showcase](#live-motion-showcase) · [Learn & Study Breakdowns](#learn--study-every-design-breakdown) · [Full Catalog](#full-catalog) · [Use Locally with Agents](#use-locally-with-your-ai-agent) · [SpaceDesign App & MCP](#spacedesign-full-workbench--mcp) · [Why Open Source](#why-i-open-sourced-this)
 
 </div>
 
@@ -155,6 +155,27 @@ Click any animated preview to open its full local Markdown design breakdown (bil
 
 > Browse all 60 items in [catalog/branding.md](catalog/branding.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
 
+
+---
+
+## Learn & Study Every Design Breakdown
+
+Every single one of the **778 designs** is built to be **studied, learned from, and reproduced**, whether you are sharpening your own design eye or teaching your AI Agent how to build better interfaces.
+
+<p align="center">
+  <a href="inspirations/product/519a580167ece2f3.md">
+    <img src="assets/breakdown-preview.jpg" alt="Sipwave Drinks App — Design breakdown, methods, and bilingual Agent prompt" width="92%" />
+  </a>
+</p>
+
+Each card includes four structured learning modules:
+
+- **What Makes It Work & Design Methods**: Explains the exact visual hierarchy, color restraint, corner radii, shadow layering, and motion timing behind the piece.
+- **Ready-to-Use Bilingual Prompts (EN / 中文)**: Translates the visual craft into concrete prompts you can copy straight into Claude Code, Codex, or Cursor.
+- **Bilingual Design Vocabulary**: Maps professional UI & motion terms (English, Chinese, and plain-language meaning) so builders can describe taste precisely.
+- **Scenarios, Pitfalls & Practice**: Shows where the pattern shines, common mistakes to avoid, and a quick hands-on exercise to try yourself.
+
+> Example breakdown card: **[Read Sipwave Drinks App (Markdown)](inspirations/product/519a580167ece2f3.md)** · **[Open Interactive Breakdown on spacedesign.art](https://spacedesign.art/card/inspiration/519a580167ece2f3)**
 
 ---
 

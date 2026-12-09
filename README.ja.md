@@ -158,6 +158,24 @@
 
 ---
 
+## すべての作品に「デザイン解説＆プロンプト」付きで学べる
+
+全 **778 件のデザイン** それぞれに「なぜ良く見えるのか」「どんなデザイン手法・実装テクニックが使われているか」「AI Agent に伝えるための日英/中英プロンプト」を収録しており、鑑賞しながら実践的に学べます。
+
+<p align="center">
+  <a href="inspirations/product/519a580167ece2f3.md">
+    <img src="assets/breakdown-preview.jpg" alt="Sipwave Drinks App デザイン解説とプロンプト例" width="92%" />
+  </a>
+</p>
+
+- **デザイン手法と実装ポイント**：タイポグラフィ階層、配色バランス、角丸・影、アニメーション設計をわかりやすく分解。
+- **そのまま使える Agent プロンプト**：Claude Code / Codex / Cursor に貼って再現できる英語・中国語プロンプト付き。
+- **専門デザイン語彙と注意点**：デザイン用語集、適用シーン、よくある落とし穴、練習課題まで整理。
+
+> サンプルを見る：**[Sipwave Drinks App 解説カード](inspirations/product/519a580167ece2f3.md)** · **[spacedesign.art で開く](https://spacedesign.art/card/inspiration/519a580167ece2f3)**
+
+---
+
 ## 全カテゴリ一覧
 
 | カテゴリ | 件数 | カバーギャラリー | ローカルデータ |

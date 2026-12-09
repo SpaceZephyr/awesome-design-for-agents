@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[分类动图示例](#分类动图示例) · [完整目录导航](#完整目录导航) · [本地给 Agent 调用](#本地直接给-agent-调用) · [SpaceDesign 官网与 MCP](#spacedesign-客户端与-mcp) · [为什么开源这个仓库](#为什么开源这个仓库)
+[分类动图示例](#分类动图示例) · [每个设计都带解读与提示词](#每个设计都配有设计解读与提示词方便学习) · [完整目录导航](#完整目录导航) · [本地给 Agent 调用](#本地直接给-agent-调用) · [SpaceDesign 官网与 MCP](#spacedesign-客户端与-mcp) · [为什么开源这个仓库](#为什么开源这个仓库)
 
 </div>
 
@@ -155,6 +155,27 @@
 
 > 查看该分类全部 60 个素材：[catalog/branding.md](catalog/branding.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
 
+
+---
+
+## 每个设计都配有「设计解读与提示词」，方便学习
+
+本仓库里的 **778 个设计** 都可以直接打开看和系统学习，每一张卡片都帮你把「为什么好看、用了什么设计方法、怎么写提示词让 AI 复刻」拆得明明白白。
+
+<p align="center">
+  <a href="inspirations/product/519a580167ece2f3.md">
+    <img src="assets/breakdown-preview.jpg" alt="Sipwave Drinks App 设计解读、设计方法与双语提示词示例" width="92%" />
+  </a>
+</p>
+
+每一张卡片都包含 4 块学习内容：
+
+- **设计亮点与实现手法（用了什么设计方法）**：逐条拆解字号层级、配色比例、圆角投影、动效时长与缓动逻辑，一眼看懂好设计到底赢在哪里。
+- **中英文复刻提示词（直接给 Agent 用）**：把视觉和交互细节翻译成可直接复制给 Claude Code / Codex / Cursor 的中英文提示词。
+- **双语设计词汇表**：整理该作品涉及的专业设计术语（英文 + 中文 + 大白话释义），帮非设计师快速积累「向 AI 描述审美」的词汇库。
+- **适用场景、避坑提醒与动手练习**：告诉你什么业务场景适合用、写代码时最容易踩什么坑，以及怎么动手练一遍。
+
+> 点开看完整示例：**[Sipwave Drinks App 完整设计解读（Markdown）](inspirations/product/519a580167ece2f3.md)** · **[去 spacedesign.art 打开在线互动解读页](https://spacedesign.art/card/inspiration/519a580167ece2f3)**
 
 ---
 
