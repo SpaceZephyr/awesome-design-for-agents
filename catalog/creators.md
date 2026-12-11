@@ -1,51 +1,52 @@
-# Featured Designers & Credits (332 Creators)
+# Featured Designers & Credits (335 Creators)
 
 [Back to README](../README.md) · [简体中文](../README.zh-CN.md)
 
-A heartfelt thank-you to all **332 designers, engineers, and studios** whose public craft inspired this collection. Every reference links back to its original post. If you are a creator and want to update your attribution or remove an item, please open an issue or PR.
+A heartfelt thank-you to all **335 designers, engineers, and studios** whose public craft inspired this collection. Every reference links back to its original post. If you are a creator and want to update your attribution or remove an item, please open an issue or PR.
 
 | Creator | Featured Works | Sample Reference |
 | --- | ---: | --- |
-| [@60fpsdesign](https://x.com/60fpsdesign) | 25 | [Duolingo Year Review](../inspirations/motion/0de13c4952a5cbc3.md) |
-| [@bestdesignsonx](https://x.com/bestdesignsonx) | 23 | [Glass Navigation Bar](../inspirations/motion/41e7a24fd008c505.md) |
-| [@joshpuckett](https://x.com/joshpuckett) | 23 | [Interface Craft Year Reel](../inspirations/product/3db893e84112f006.md) |
-| [@AdityaSur11](https://x.com/AdityaSur11) | 22 | [Ripple Orb Component](../inspirations/motion/833df7789f1f0a05.md) |
-| [@rebrandgallery](https://x.com/rebrandgallery) | 21 | [Tikoscan Brand Refresh](../inspirations/branding/f3519fa4ebe4a63a.md) |
+| [@60fpsdesign](https://x.com/60fpsdesign) | 26 | [ChatGPT Dot Welcome Animation](../inspirations/product/31efb9cd6362cc51.md) |
+| [@bestdesignsonx](https://x.com/bestdesignsonx) | 25 | [React Liquid Glass](../inspirations/motion/bfde7b4f3e9322fe.md) |
+| [@joshpuckett](https://x.com/joshpuckett) | 25 | [Hobbit Character Tracker](../inspirations/product/6942a3649a708cda.md) |
+| [@rebrandgallery](https://x.com/rebrandgallery) | 25 | [Rerun Visual Identity](../inspirations/branding/dbafecad2da514c1.md) |
+| [@AdityaSur11](https://x.com/AdityaSur11) | 24 | [Interactive Lego Footer](../inspirations/motion/d3d16864f45de845.md) |
 | [@benjitaylor](https://x.com/benjitaylor) | 20 | [Personal Site Avatar](../inspirations/web/d76bb72b4ada4009.md) |
-| [@davidhaz](https://x.com/davidhaz) | 17 | [Concept Launch Teaser](../inspirations/product/1532c52468001ded.md) |
-| [@ALCrego_](https://x.com/ALCrego_) | 14 | [Interlined Motion Study](../inspirations/illustration/f1221acc887c75d2.md) |
-| [@jh3yy](https://x.com/jh3yy) | 14 | [Konami Guitar Scrapbook](../inspirations/web/1ae147503b3c2319.md) |
+| [@davidhaz](https://x.com/davidhaz) | 20 | [Heatmap Reveal Effect](../inspirations/motion/3b20b9fb4ddc1f10.md) |
+| [@ALCrego_](https://x.com/ALCrego_) | 16 | [Poetrified Motion Piece](../inspirations/illustration/16ac083202b97194.md) |
+| [@jh3yy](https://x.com/jh3yy) | 15 | [Infinity Fir Tree](../inspirations/3d/a47a46d0e3591742.md) |
 | [@mrblackstudio](https://x.com/mrblackstudio) | 14 | [Sticky Tab Bookmarks](../inspirations/product/0df18df92f508618.md) |
 | [@Nomandsign](https://x.com/Nomandsign) | 14 | [Sticky Leaves Residue](../inspirations/motion/a26f2294f345d42e.md) |
 | [@ingi_erlingsson](https://x.com/ingi_erlingsson) | 13 | [Gemini Neon Comfy Playground](../inspirations/motion/a978bef9fab7a5a4.md) |
 | [@nitishkmrk](https://x.com/nitishkmrk) | 13 | [Card Splitting Accordion](../inspirations/motion/529f74950a364d6a.md) |
 | [@oliverhamrin](https://x.com/oliverhamrin) | 13 | [NU Logo Variants Motion](../inspirations/branding/337b54d3bee773da.md) |
+| [@basit_designs](https://x.com/basit_designs) | 12 | [Liquid Glass Card Stacks](../inspirations/motion/3fdba97ad98ad926.md) |
+| [@emilkowalski](https://x.com/emilkowalski) | 12 | [AI For UI Trailer](../inspirations/product/3557b4ce31d6e822.md) |
 | [@jakubkrehel](https://x.com/jakubkrehel) | 12 | [Iridescent Agent Status Pill](../inspirations/motion/6004feb0880641f6.md) |
 | [@shedsgns](https://x.com/shedsgns) | 12 | [Contributions Graph Motion](../inspirations/web/1ff78da9625549bf.md) |
-| [@basit_designs](https://x.com/basit_designs) | 11 | [Creative Branding Cards](../inspirations/branding/c436054a89a411a7.md) |
-| [@emilkowalski](https://x.com/emilkowalski) | 11 | [Interruptible UI Animation](../inspirations/motion/3602c4a166ebcab6.md) |
 | [@ktnr23](https://x.com/ktnr23) | 11 | [Mascot Launch Animation](../inspirations/illustration/d5e98a19ddd0cab0.md) |
 | [@raphaelsalaja](https://x.com/raphaelsalaja) | 11 | [Pond Website Update](../inspirations/web/d03fefe008815d41.md) |
-| [@spottedinprod](https://x.com/spottedinprod) | 10 | [Rex Multiplexing Interface](../inspirations/product/c052cb8cc023dbda.md) |
+| [@spottedinprod](https://x.com/spottedinprod) | 11 | [Archiv Objects Showcase](../inspirations/product/2541a210fd4905e7.md) |
+| [@okazz_](https://x.com/okazz_) | 10 | [Geometric Shape Motion](../inspirations/motion/14e8153083278793.md) |
+| [@greensock](https://x.com/greensock) | 9 | [Sony Walkman Site Showcase](../inspirations/web/2a1758b4173edda5.md) |
 | [@Jakubantalik](https://x.com/Jakubantalik) | 9 | [Generative Effect Skill](../inspirations/product/004a4aa4b6fe5bac.md) |
+| [@TweetsByTBI](https://x.com/TweetsByTBI) | 9 | [Landscape Studio Branding](../inspirations/branding/1406e1c8088f25e5.md) |
 | [@AnaArsonist](https://x.com/AnaArsonist) | 8 | [Instant Nextjs Navigation](../inspirations/web/9e18a52bed9a4fd8.md) |
-| [@okazz_](https://x.com/okazz_) | 8 | [Coded Motion Study](../inspirations/motion/5f0538ad0c384409.md) |
 | [@raunofreiberg](https://x.com/raunofreiberg) | 8 | [Rauno Freiberg's Portfolio](../inspirations/web/9f4906f7b6ed7464.md) |
 | [@ayushsoni_io](https://x.com/ayushsoni_io) | 7 | [Identity Motion Study](../inspirations/branding/b8debeab70a786a9.md) |
 | [@Designownow_](https://x.com/Designownow_) | 7 | [Lunar Fellows Brand Design](../inspirations/branding/5d885988779c449d.md) |
 | [@disarto_max](https://x.com/disarto_max) | 7 | [UI Elements Collection](../inspirations/product/64637010f676f2e2.md) |
-| [@greensock](https://x.com/greensock) | 7 | [Grids Agency Website](../inspirations/web/f728292cd39e5056.md) |
 | [@ozzyxs1a](https://x.com/ozzyxs1a) | 7 | [New Mark Site And Components](../inspirations/web/38724ce1341bcfc7.md) |
-| [@proskuaaa](https://x.com/proskuaaa) | 6 | [Feed Chat Customisation](../inspirations/product/d5d5a2fa7a6872a6.md) |
+| [@proskuaaa](https://x.com/proskuaaa) | 7 | [Market Hours Interface](../inspirations/product/14ae0dc4164250df.md) |
+| [@kevserctk](https://x.com/kevserctk) | 6 | [Product Section UI Animation](../inspirations/web/7fbd86d7ba529140.md) |
 | [@hiro000509](https://x.com/hiro000509) | 5 | [Artwork Series 31 To 35](../inspirations/illustration/98d1a3bcab01fae6.md) |
 | [@itshassco](https://x.com/itshassco) | 5 | [Custom Watch Face](../inspirations/product/4bf506275d2006cb.md) |
 | [@jesper_alpacka](https://x.com/jesper_alpacka) | 5 | [Interactive Resume Website](../inspirations/web/0074de5567fd44dc.md) |
-| [@kevserctk](https://x.com/kevserctk) | 5 | [Activity Tracking Animation](../inspirations/product/a9a3386674e124d3.md) |
 | [@radiofun8](https://x.com/radiofun8) | 5 | [Depth Metal Shader](../inspirations/3d/3971ee3e09deaac6.md) |
-| [@TweetsByTBI](https://x.com/TweetsByTBI) | 5 | [Fermat Fashion Identity](../inspirations/branding/dec27d707ea4481b.md) |
 | [@alexabraham](https://x.com/alexabraham) | 4 | [Markets Timeline Interface Film](../inspirations/branding/e75b592ab3389376.md) |
 | [@AreadneMaria](https://x.com/AreadneMaria) | 4 | [Playful Interactive Toy](../inspirations/illustration/b750d198336fad1b.md) |
 | [@its_sslvr](https://x.com/its_sslvr) | 4 | [Twin Gradient Posters](../inspirations/motion/78dbae61c470d4bf.md) |
+| [@reactiive_](https://x.com/reactiive_) | 4 | [Coinbase Wallet QR Interaction](../inspirations/product/0bb0e60d402675b4.md) |
 | [@alexvanderzon](https://x.com/alexvanderzon) | 3 | [Draggable Savings Curve](../inspirations/motion/4561071cd9b4c7d5.md) |
 | [@benjaminnathan](https://x.com/benjaminnathan) | 3 | [Lens-Warped Framer Folders](../inspirations/motion/1c3ed6abc9e9746b.md) |
 | [@BrettFromDJ](https://x.com/BrettFromDJ) | 3 | [Liquid Chrome Stepper](../inspirations/motion/fae0e7bcf39c325c.md) |
@@ -54,7 +55,8 @@ A heartfelt thank-you to all **332 designers, engineers, and studios** whose pub
 | [@ggsimm](https://x.com/ggsimm) | 3 | [Contribution Graph Painter](../inspirations/motion/9c0bcd82ef127a07.md) |
 | [@haris_chc](https://x.com/haris_chc) | 3 | [Animated NVIDIA Earnings Posters](../inspirations/motion/4c6c0702c5476feb.md) |
 | [@jamesm](https://x.com/jamesm) | 3 | [Blender Weekend Experiment](../inspirations/3d/4794322f284d33c7.md) |
-| [@reactiive_](https://x.com/reactiive_) | 3 | [Exact Web Experience](../inspirations/web/161e3f2fe4b37c30.md) |
+| [@JulianGarnier](https://x.com/JulianGarnier) | 3 | [Anime Editor Hero](../inspirations/web/51512789576490eb.md) |
+| [@seanaiux](https://x.com/seanaiux) | 3 | [Dark Light Switch](../inspirations/product/363af3f8e696c4ed.md) |
 | [@sekachov](https://x.com/sekachov) | 3 | [Atlas Logo Library](../inspirations/motion/7d07b2d4013f76ee.md) |
 | [@tojawuzik](https://x.com/tojawuzik) | 3 | [Iridescent Ring Button](../inspirations/motion/a6b307f2ee0539d6.md) |
 | [@47thegreat_](https://x.com/47thegreat_) | 2 | [Becoming, Editorial Series](../inspirations/3d/952c8170e0d3d699.md) |
@@ -69,11 +71,13 @@ A heartfelt thank-you to all **332 designers, engineers, and studios** whose pub
 | [@eujinco](https://x.com/eujinco) | 2 | [Keypad Digits to Particles](../inspirations/product/5c67641b602e066c.md) |
 | [@iampetrknoll](https://x.com/iampetrknoll) | 2 | [Anchored Dot Filter Nav](../inspirations/motion/baa2fd4ef8d7f1ac.md) |
 | [@kaolti](https://x.com/kaolti) | 2 | [Raymarched Jello Button](../inspirations/motion/cac14cade14adb26.md) |
+| [@KelacuMelam](https://x.com/KelacuMelam) | 2 | [Optical Engraving WebGL](../inspirations/3d/754ac4b13781cc2c.md) |
 | [@kvnkld](https://x.com/kvnkld) | 2 | [AI Agent Approval Cards](../inspirations/motion/09126446b7d36d3b.md) |
 | [@nickpylll](https://x.com/nickpylll) | 2 | [Wallet Quick Action Button](../inspirations/motion/f751d36a5d0136fb.md) |
 | [@nilseller](https://x.com/nilseller) | 2 | [Agents on an iPod Nano](../inspirations/motion/edf7328404422875.md) |
 | [@nurpraditya](https://x.com/nurpraditya) | 2 | [Web-Slinging Dropdown](../inspirations/web/0354951ba2eb0bb3.md) |
 | [@prachiruns](https://x.com/prachiruns) | 2 | [Crafted Website WIP](../inspirations/web/400bd43efe7066b4.md) |
+| [@praveenisomer](https://x.com/praveenisomer) | 2 | [Neural Brand Visualization](../inspirations/branding/981670b0bf67dcf7.md) |
 | [@prekesh](https://x.com/prekesh) | 2 | [Unread Count as Glossy Spheres](../inspirations/3d/f90403db45dd7944.md) |
 | [@raul_dronca](https://x.com/raul_dronca) | 2 | [Hand-Drawn Nav Highlight](../inspirations/motion/8f2bc212392037c2.md) |
 | [@samstooff](https://x.com/samstooff) | 2 | [Sam Stoof's First Issue](../inspirations/motion/8bda8c26fe1558a2.md) |
@@ -126,6 +130,7 @@ A heartfelt thank-you to all **332 designers, engineers, and studios** whose pub
 | [@bogdan_qclay](https://x.com/bogdan_qclay) | 1 | [Classical Hands Fintech Hero](../inspirations/web/fdbfb63386732263.md) |
 | [@bot](https://x.com/bot) | 1 | [Tumbling Mascots for Grok Bot](../inspirations/motion/9cb29c62ff259750.md) |
 | [@bptrz](https://x.com/bptrz) | 1 | [Lockable Credit Card](../inspirations/motion/6381b7687b1c2743.md) |
+| [@bricksdept](https://x.com/bricksdept) | 1 | [Raycast Motion Design](../inspirations/motion/792dd4419c7a9082.md) |
 | [@brolket](https://x.com/brolket) | 1 | [Red Dither Watchers](../inspirations/motion/34451db7fab8ebed.md) |
 | [@byoffgrid](https://x.com/byoffgrid) | 1 | [Offgrid June Reel](../inspirations/motion/3d20a8a73608db76.md) |
 | [@byprakash_](https://x.com/byprakash_) | 1 | [Custom Visa Card Setup](../inspirations/product/0bfe6c040bbbe4bf.md) |
@@ -268,7 +273,6 @@ A heartfelt thank-you to all **332 designers, engineers, and studios** whose pub
 | [@paulfaivret](https://x.com/paulfaivret) | 1 | [Interfere Landing Directions](../inspirations/product/ea1bec4efd6c9681.md) |
 | [@pierscowburn](https://x.com/pierscowburn) | 1 | [Detection-Box Letter R](../inspirations/motion/ad8f002da354290f.md) |
 | [@poetengineer__](https://x.com/poetengineer__) | 1 | [Hand-Tracked Coding Mech](../inspirations/motion/4ce2a5e72c9dea80.md) |
-| [@praveenisomer](https://x.com/praveenisomer) | 1 | [Cobalt X-Ray Health Posters](../inspirations/branding/1f878443772cfdbe.md) |
 | [@privetavdey](https://x.com/privetavdey) | 1 | [A Sending Animation](../inspirations/motion/509c1aca07ba8953.md) |
 | [@protoduct_ai](https://x.com/protoduct_ai) | 1 | [CosmicOrb SwiftUI](../inspirations/3d/1f0f1eba00e330ba.md) |
 | [@qu991221](https://x.com/qu991221) | 1 | [Cloud Pasture](../inspirations/3d/07fd32f194e856cc.md) |
@@ -290,7 +294,6 @@ A heartfelt thank-you to all **332 designers, engineers, and studios** whose pub
 | [@sarveshhpansare](https://x.com/sarveshhpansare) | 1 | [Morphing Outline 404](../inspirations/motion/50968470fe1eeee2.md) |
 | [@sayphur](https://x.com/sayphur) | 1 | [Unfolding Purple Mech Sphere](../inspirations/3d/cb709f8306ab2fe4.md) |
 | [@scott_bair](https://x.com/scott_bair) | 1 | [AIMS Brand Book with Netflix](../inspirations/branding/308c9a053e049e53.md) |
-| [@seanaiux](https://x.com/seanaiux) | 1 | [Amber Ambient Desktop Hub](../inspirations/product/1d731fe39d8ccef7.md) |
 | [@seesawsite](https://x.com/seesawsite) | 1 | [Cursor Compile Event Page](../inspirations/web/6e474c5625897f1d.md) |
 | [@shiv_visual](https://x.com/shiv_visual) | 1 | [Rolling Tiles and Spheres](../inspirations/motion/f601d2a005b8c01d.md) |
 | [@snehadesigns_](https://x.com/snehadesigns_) | 1 | [Nomi Interface Creature](../inspirations/illustration/14e8bfedd365a111.md) |

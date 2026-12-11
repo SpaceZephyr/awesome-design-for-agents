@@ -4,7 +4,7 @@
 
 <br/>
 
-[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-778-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-332-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
+[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-818-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-335-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -12,7 +12,7 @@
 
 </div>
 
-> **Curated by [spacedesign.art](https://spacedesign.art/)**: Explore all 778+ inspirations with looping HD video playback, **20+ daily new designs**, **115 interactive Web & APP style systems (`DESIGN.md` + full source)**, and one-click **[SpaceDesign MCP](https://spacedesign.art/mcp/)** for Claude Code, Codex & Cursor.
+> **Curated by [spacedesign.art](https://spacedesign.art/)**: Explore all 818+ inspirations with looping HD video playback, **20+ daily new designs**, **202 interactive Web & APP style systems (`DESIGN.md` + full source)**, and one-click **[SpaceDesign MCP](https://spacedesign.art/mcp/)** for Claude Code, Codex & Cursor.
 
 ---
 
@@ -20,7 +20,7 @@
 
 Click any animated preview to open its full local Markdown design breakdown (bilingual tags, highlights, techniques, pitfalls, and ready-to-use Agent prompts), or click **HD Video** to inspect the interactive card on [spacedesign.art](https://spacedesign.art/inspiration/).
 
-### APP & Product UI (118)
+### APP & Product UI (125)
 
 <table>
   <tr>
@@ -45,9 +45,9 @@ Click any animated preview to open its full local Markdown design breakdown (bil
   </tr>
 </table>
 
-> Browse all 118 items in [catalog/product.md](catalog/product.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
+> Browse all 125 items in [catalog/product.md](catalog/product.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
 
-### Web & Interactive Landing Pages (88)
+### Web & Interactive Landing Pages (93)
 
 <table>
   <tr>
@@ -72,9 +72,9 @@ Click any animated preview to open its full local Markdown design breakdown (bil
   </tr>
 </table>
 
-> Browse all 88 items in [catalog/web.md](catalog/web.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
+> Browse all 93 items in [catalog/web.md](catalog/web.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
 
-### Motion & Micro-Interactions (436)
+### Motion & Micro-Interactions (449)
 
 <table>
   <tr>
@@ -99,9 +99,9 @@ Click any animated preview to open its full local Markdown design breakdown (bil
   </tr>
 </table>
 
-> Browse all 436 items in [catalog/motion.md](catalog/motion.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
+> Browse all 449 items in [catalog/motion.md](catalog/motion.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
 
-### 3D & Shaders (50)
+### 3D & Shaders (53)
 
 <table>
   <tr>
@@ -126,9 +126,9 @@ Click any animated preview to open its full local Markdown design breakdown (bil
   </tr>
 </table>
 
-> Browse all 50 items in [catalog/3d.md](catalog/3d.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
+> Browse all 53 items in [catalog/3d.md](catalog/3d.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
 
-### Branding & Visual Identity (60)
+### Branding & Visual Identity (69)
 
 <table>
   <tr>
@@ -153,14 +153,14 @@ Click any animated preview to open its full local Markdown design breakdown (bil
   </tr>
 </table>
 
-> Browse all 60 items in [catalog/branding.md](catalog/branding.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
+> Browse all 69 items in [catalog/branding.md](catalog/branding.md) · [Watch live on spacedesign.art](https://spacedesign.art/inspiration/)
 
 
 ---
 
 ## Learn & Study Every Design Breakdown
 
-Every single one of the **778 designs** is built to be **studied, learned from, and reproduced**, whether you are sharpening your own design eye or teaching your AI Agent how to build better interfaces.
+Every single one of the **818 designs** is built to be **studied, learned from, and reproduced**, whether you are sharpening your own design eye or teaching your AI Agent how to build better interfaces.
 
 <p align="center">
   <a href="inspirations/product/519a580167ece2f3.md">
@@ -181,26 +181,26 @@ Each card includes four structured learning modules:
 
 ## Full Catalog
 
-All **925 open-source design resources** organized into browsable cover galleries and machine-readable local JSON indexes:
+All **965 open-source design resources** organized into browsable cover galleries and machine-readable local JSON indexes:
 
 | Category | Count | Visual Cover Gallery | Local Data |
 | --- | ---: | --- | --- |
-| **Motion & Micro-Interactions** | 436 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
-| **APP & Product UI** | 118 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
-| **Web Visuals & Landing Pages** | 88 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
-| **Branding & Identity** | 60 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
-| **3D & Shaders** | 50 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
-| **Illustration** | 18 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
+| **Motion & Micro-Interactions** | 449 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
+| **APP & Product UI** | 125 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
+| **Web Visuals & Landing Pages** | 93 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
+| **Branding & Identity** | 69 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
+| **3D & Shaders** | 53 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
+| **Illustration** | 21 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
 | **Print & Editorial** | 8 | [catalog/print.md](catalog/print.md) | `inspirations/print/` |
 | **Open-Source Design Agent Skills** | 50 | [catalog/skills.md](catalog/skills.md) | `data/skills.json` |
 | **Design Engineering Tools** | 97 | [catalog/tools.md](catalog/tools.md) | `data/tools.json` |
-| **Featured Designers Directory** | 332 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
+| **Featured Designers Directory** | 335 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
 
 ---
 
 ## Use Locally with Your AI Agent
 
-Clone once and let Claude Code, Codex, Cursor, or Windsurf search all 778 structured references locally.
+Clone once and let Claude Code, Codex, Cursor, or Windsurf search all 818 structured references locally.
 
 ```bash
 git clone https://github.com/SpaceZephyr/awesome-design-for-agents.git
@@ -227,32 +227,108 @@ node scripts/search.mjs "液态玻璃"
 
 ## SpaceDesign Full Workbench & MCP
 
-Everything in this GitHub repository is free and open-source. When you want faster daily discovery and full style source code directly inside your agent, check out **[spacedesign.art](https://spacedesign.art/)**:
+Everything in this GitHub repository is free and open-source. Two MCP servers bring it into Claude Code, Cursor, Codex and other agents.
+
+### Open-Source Inspiration MCP Server
+
+[SpaceZephyr/spacedesign-mcp](https://github.com/SpaceZephyr/spacedesign-mcp) (MIT) lets your agent search all 818 cases in this repository and read each full breakdown without cloning it. It runs on any OS with Node.js 18+ and needs no account or API key.
+
+```bash
+claude mcp add -s user spacedesign-inspiration -- npx -y github:SpaceZephyr/spacedesign-mcp
+```
+
+For Cursor, Codex and other clients, see the [setup guide](https://github.com/SpaceZephyr/spacedesign-mcp#install).
+
+### SpaceDesign App with the Full MCP
+
+When you want faster daily discovery and full style source code directly inside your agent, the [SpaceDesign](https://spacedesign.art/) desktop app (macOS 14+, Windows 10 / 11) adds 202 interactive Web & APP style systems (`DESIGN.md` + full source), daily new inspiration and a built-in MCP server. Your agent can read a style's source and build prototypes and PRDs in that style from one sentence.
+
+**1. Install the app** from [spacedesign.art](https://spacedesign.art/). The MCP server ships inside it, with no API key or account needed.
+
+**2. Connect your agent.** Open **Agent** at the bottom left of the app and click **Connect** next to your agent, or add it by hand:
+
+<details>
+<summary><b>Claude Code</b></summary>
+
+macOS:
+
+```bash
+claude mcp add -s user spacedesign -- /Applications/SpaceDesign.app/Contents/MacOS/SpaceDesign --mcp
+```
+
+Windows (PowerShell):
+
+```powershell
+claude mcp add -s user spacedesign -- "$env:LOCALAPPDATA\Programs\SpaceDesign\SpaceDesign.exe" --mcp
+```
+
+</details>
+
+<details>
+<summary><b>Cursor, Claude Desktop, VS Code and other clients</b></summary>
+
+```json
+{
+  "mcpServers": {
+    "spacedesign": {
+      "command": "/Applications/SpaceDesign.app/Contents/MacOS/SpaceDesign",
+      "args": ["--mcp"]
+    }
+  }
+}
+```
+
+On Windows, use `C:\\Users\\YourName\\AppData\\Local\\Programs\\SpaceDesign\\SpaceDesign.exe` as the command.
+
+</details>
+
+<details>
+<summary><b>Codex</b></summary>
+
+Add to `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.spacedesign]
+command = '/Applications/SpaceDesign.app/Contents/MacOS/SpaceDesign'
+args = ["--mcp"]
+```
+
+On Windows, use `'C:\Users\YourName\AppData\Local\Programs\SpaceDesign\SpaceDesign.exe'` as the command.
+
+</details>
+
+**3. Start with one sentence.**
+
+> Find a few scroll storytelling cases in the SpaceDesign inspiration library, then build our landing page in the A24 Indie Film Gallery style.
+
+Free: search both libraries, read the first half of each `DESIGN.md` and inspiration breakdown, and try one design and one PRD. A [Pro license key](https://spacedesign.art/mcp/) unlocks full style source, full breakdowns and unlimited designs on one device.
 
 | Capability | This Open-Source Repo | [spacedesign.art](https://spacedesign.art/) (App & MCP) |
 | --- | --- | --- |
-| 778 Tagged Inspirations + Bilingual Breakdowns | Free (Markdown + JSON) | Free (HD Looping Video + Desktop Preview) |
+| 818 Tagged Inspirations + Bilingual Breakdowns | Free (Markdown + JSON) | Free (HD Looping Video + Desktop Preview) |
+| MCP Server | Open-source inspiration server | Full server with 16 tools |
 | 50 Design Skills & 97 Tools | Free | Free |
 | Daily 20+ New Design Cards | Periodic Sync | Real-Time Daily Updates |
-| 115 Interactive Web & APP Style Systems (`DESIGN.md` + Source) | Link Only | Full Source + Live Preview + MCP |
+| 202 Interactive Web & APP Style Systems (`DESIGN.md` + Source) | Link Only | Full Source + Live Preview + MCP |
 | Extract Styles from Any URL / Screenshot & Build Prototypes | Local Manual | Built-in macOS / Windows Workbench |
 
 - Website & Desktop App: **[https://spacedesign.art/](https://spacedesign.art/)**
 - Live Inspiration Gallery: **[https://spacedesign.art/inspiration/](https://spacedesign.art/inspiration/)**
-- Style Library (115 Web & APP Systems): **[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
+- Style Library (202 Web & APP Systems): **[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
 - Connect via MCP: **[https://spacedesign.art/mcp/](https://spacedesign.art/mcp/)**
+- New to `DESIGN.md`? **[What is DESIGN.md](https://spacedesign.art/en/design-md/)**: the format, a blank template and how to load it in your agent
 
 ---
 
 ## Why I Open-Sourced This
 
-First, a heartfelt thank-you to all **332 designers and design engineers** who shared their work openly. I only collected, tagged, and structured these scattered gems so they are easier to study and reuse.
+First, a heartfelt thank-you to all **335 designers and design engineers** who shared their work openly. I only collected, tagged, and structured these scattered gems so they are easier to study and reuse.
 
 These motion and interaction references helped me build many real products, and this is exactly how I build products today: before writing UI code, find genuinely crafted references, understand *why* the spacing, motion rhythm, and micro-interactions work, and then hand that clear taste spec to an AI Agent.
 
 Many people ask how to improve design taste in the AI era. For product managers and builders, taste largely comes down to the ability to describe good design accurately to your Agent. That is why I open-sourced every shareable resource here:
 
-- **778 Design Inspirations**: spanning motion micro-interactions, APP & product UI, web visuals, branding, 3D, illustration, and print, each tagged in English and Chinese with design highlights, pitfalls to avoid, bilingual design vocabulary, and copy-ready Agent prompts.
+- **818 Design Inspirations**: spanning motion micro-interactions, APP & product UI, web visuals, branding, 3D, illustration, and print, each tagged in English and Chinese with design highlights, pitfalls to avoid, bilingual design vocabulary, and copy-ready Agent prompts.
 - **50 Open-Source Design Skills**: covering visual direction, motion engineering, accessibility, and typography review.
 - **97 Design Engineering Tools**: component libraries, motion frameworks, 3D tools, screen recorders, and AI coding essentials.
 
@@ -260,6 +336,6 @@ Many people ask how to improve design taste in the AI era. For product managers 
 
 ## Credits & License
 
-All original animations, screenshots, and visual artworks belong exclusively to their respective creators. Every card credits the author and links back to the original post. See all **332 featured designers** in [catalog/creators.md](catalog/creators.md). If you are a creator and would like attribution updated or an item removed, please open an issue or PR.
+All original animations, screenshots, and visual artworks belong exclusively to their respective creators. Every card credits the author and links back to the original post. See all **335 featured designers** in [catalog/creators.md](catalog/creators.md). If you are a creator and would like attribution updated or an item removed, please open an issue or PR.
 
 The curation taxonomy, bilingual tags, design breakdowns, JSON indexes, and search scripts are released under the [MIT License](LICENSE).

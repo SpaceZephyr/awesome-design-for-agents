@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Local search across all 778 inspirations, 50 skills, and 97 tools
+// Local search across all 818 inspirations, 50 skills, and 97 tools
 // Usage: node scripts/search.mjs "onboarding" [--category motion] [--limit 10]
 import fs from "node:fs";
 import path from "node:path";

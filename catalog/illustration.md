@@ -1,10 +1,15 @@
-# Illustration (插画) · 18 References
+# Illustration (插画) · 21 References
 
 [Back to README](../README.md) · [简体中文](../README.zh-CN.md) · [Browse Live Video Gallery](https://spacedesign.art/inspiration/)
 
 Click any cover to read its full bilingual design breakdown, tags, and ready-to-use Agent prompt.
 
 <table>
+<tr>
+<td width="33%" valign="top"><a href="../inspirations/illustration/16ac083202b97194.md"><img src="https://media.spacedesign.art/media/16ac083202b97194.jpg" alt="Poetrified Motion Piece" width="300" /></a><br/><b><a href="../inspirations/illustration/16ac083202b97194.md">Poetrified Motion Piece</a></b><br/><sub>by <a href="https://x.com/ALCrego_/status/2130905414288179565">@ALCrego_</a> · <a href="https://spacedesign.art/card/inspiration/16ac083202b97194">Video</a></sub><br/><sub><code>film grain</code> <code>monochrome image</code> <code>light beam</code></sub></td>
+<td width="33%" valign="top"><a href="../inspirations/illustration/ec55ee25ce2f1032.md"><img src="https://media.spacedesign.art/media/ec55ee25ce2f1032.jpg" alt="Middle Earth Digital Map" width="300" /></a><br/><b><a href="../inspirations/illustration/ec55ee25ce2f1032.md">Middle Earth Digital Map</a></b><br/><sub>by <a href="https://x.com/joshpuckett/status/2130479775664005161">@joshpuckett</a> · <a href="https://spacedesign.art/card/inspiration/ec55ee25ce2f1032">Video</a></sub><br/><sub><code>fantasy map</code> <code>parchment texture</code> <code>line art</code></sub></td>
+<td width="33%" valign="top"><a href="../inspirations/illustration/b760e7b45d354bf0.md"><img src="https://media.spacedesign.art/media/b760e7b45d354bf0.jpg" alt="Untouchable Motion Piece" width="300" /></a><br/><b><a href="../inspirations/illustration/b760e7b45d354bf0.md">Untouchable Motion Piece</a></b><br/><sub>by <a href="https://x.com/ALCrego_/status/2130333265324105943">@ALCrego_</a> · <a href="https://spacedesign.art/card/inspiration/b760e7b45d354bf0">Video</a></sub><br/><sub><code>particle system</code> <code>point cloud</code> <code>symmetrical composition</code></sub></td>
+</tr>
 <tr>
 <td width="33%" valign="top"><a href="../inspirations/illustration/f1221acc887c75d2.md"><img src="https://media.spacedesign.art/media/f1221acc887c75d2.jpg" alt="Interlined Motion Study" width="300" /></a><br/><b><a href="../inspirations/illustration/f1221acc887c75d2.md">Interlined Motion Study</a></b><br/><sub>by <a href="https://x.com/ALCrego_/status/2130015858302857287">@ALCrego_</a> · <a href="https://spacedesign.art/card/inspiration/f1221acc887c75d2">Video</a></sub><br/><sub><code>glitch aesthetic</code> <code>scanline noise</code> <code>high contrast</code></sub></td>
 <td width="33%" valign="top"><a href="../inspirations/illustration/d5e98a19ddd0cab0.md"><img src="https://media.spacedesign.art/media/d5e98a19ddd0cab0.jpg" alt="Mascot Launch Animation" width="300" /></a><br/><b><a href="../inspirations/illustration/d5e98a19ddd0cab0.md">Mascot Launch Animation</a></b><br/><sub>by <a href="https://x.com/ktnr23/status/2129974614063280395">@ktnr23</a> · <a href="https://spacedesign.art/card/inspiration/d5e98a19ddd0cab0">Video</a></sub><br/><sub><code>mascot</code> <code>app icon</code> <code>clay render</code></sub></td>

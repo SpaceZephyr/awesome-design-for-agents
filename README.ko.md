@@ -4,7 +4,7 @@
 
 <br/>
 
-[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-778-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-332-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
+[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-818-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-335-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어**
 
@@ -12,7 +12,7 @@
 
 </div>
 
-> **Curated by [spacedesign.art](https://spacedesign.art/)**: 고화질 루프 영상, **매일 20개 이상의 신규 디자인 카드**, **115개 웹·앱 전체 스타일 소스(`DESIGN.md` 포함)**, 그리고 원클릭 **[SpaceDesign MCP](https://spacedesign.art/mcp/)**를 [spacedesign.art](https://spacedesign.art/)에서 바로 경험해 보세요.
+> **Curated by [spacedesign.art](https://spacedesign.art/)**: 고화질 루프 영상, **매일 20개 이상의 신규 디자인 카드**, **202개 웹·앱 전체 스타일 소스(`DESIGN.md` 포함)**, 그리고 원클릭 **[SpaceDesign MCP](https://spacedesign.art/mcp/)**를 [spacedesign.art](https://spacedesign.art/)에서 바로 경험해 보세요.
 
 ---
 
@@ -20,7 +20,7 @@
 
 **APP / Web / Motion / 3D / Branding**으로 명확히 분류했습니다. GIF를 클릭하면 태그·해설·Agent 프롬프트가 담긴 로컬 Markdown 카드가 열리며, **HD 영상**을 누르면 [spacedesign.art](https://spacedesign.art/inspiration/)에서 고화질로 감상할 수 있습니다.
 
-### APP 및 프로덕트 UI (118)
+### APP 및 프로덕트 UI (125)
 
 <table>
   <tr>
@@ -45,9 +45,9 @@
   </tr>
 </table>
 
-> 이 카테고리 전체 118개 보기: [catalog/product.md](catalog/product.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
+> 이 카테고리 전체 125개 보기: [catalog/product.md](catalog/product.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
 
-### Web 및 인터랙티브 랜딩 페이지 (88)
+### Web 및 인터랙티브 랜딩 페이지 (93)
 
 <table>
   <tr>
@@ -72,9 +72,9 @@
   </tr>
 </table>
 
-> 이 카테고리 전체 88개 보기: [catalog/web.md](catalog/web.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
+> 이 카테고리 전체 93개 보기: [catalog/web.md](catalog/web.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
 
-### Motion 및 마이크로 인터랙션 (436)
+### Motion 및 마이크로 인터랙션 (449)
 
 <table>
   <tr>
@@ -99,9 +99,9 @@
   </tr>
 </table>
 
-> 이 카테고리 전체 436개 보기: [catalog/motion.md](catalog/motion.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
+> 이 카테고리 전체 449개 보기: [catalog/motion.md](catalog/motion.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
 
-### 3D 및 셰이더 (50)
+### 3D 및 셰이더 (53)
 
 <table>
   <tr>
@@ -126,9 +126,9 @@
   </tr>
 </table>
 
-> 이 카테고리 전체 50개 보기: [catalog/3d.md](catalog/3d.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
+> 이 카테고리 전체 53개 보기: [catalog/3d.md](catalog/3d.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
 
-### Branding 및 비주얼 아이덴티티 (60)
+### Branding 및 비주얼 아이덴티티 (69)
 
 <table>
   <tr>
@@ -153,14 +153,14 @@
   </tr>
 </table>
 
-> 이 카테고리 전체 60개 보기: [catalog/branding.md](catalog/branding.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
+> 이 카테고리 전체 69개 보기: [catalog/branding.md](catalog/branding.md) · [spacedesign.art에서 HD 영상 보기](https://spacedesign.art/inspiration/)
 
 
 ---
 
 ## 모든 디자인에「디자인 해설 & 프롬프트」제공으로 바로 학습
 
-수록된 **778개 디자인** 모두 감상하고 학습할 수 있도록「어떤 디자인 기법을 썼는지」「왜 완성도가 높은지」「AI Agent에게 바로 복붙할 프롬프트」를 빠짐없이 정리했습니다.
+수록된 **818개 디자인** 모두 감상하고 학습할 수 있도록「어떤 디자인 기법을 썼는지」「왜 완성도가 높은지」「AI Agent에게 바로 복붙할 프롬프트」를 빠짐없이 정리했습니다.
 
 <p align="center">
   <a href="inspirations/product/519a580167ece2f3.md">
@@ -180,16 +180,16 @@
 
 | 카테고리 | 수량 | 커버 갤러리 | 로컬 데이터 |
 | --- | ---: | --- | --- |
-| **Motion & 마이크로 인터랙션** | 436 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
-| **APP & 프로덕트 UI** | 118 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
-| **Web 비주얼 & 랜딩 페이지** | 88 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
-| **Branding & 아이덴티티** | 60 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
-| **3D & 셰이더** | 50 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
-| **Illustration** | 18 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
+| **Motion & 마이크로 인터랙션** | 449 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
+| **APP & 프로덕트 UI** | 125 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
+| **Web 비주얼 & 랜딩 페이지** | 93 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
+| **Branding & 아이덴티티** | 69 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
+| **3D & 셰이더** | 53 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
+| **Illustration** | 21 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
 | **Print & 에디토리얼** | 8 | [catalog/print.md](catalog/print.md) | `inspirations/print/` |
 | **Design Agent Skills** | 50 | [catalog/skills.md](catalog/skills.md) | `data/skills.json` |
 | **Design Engineering Tools** | 97 | [catalog/tools.md](catalog/tools.md) | `data/tools.json` |
-| **크리에이터 목록** | 332 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
+| **크리에이터 목록** | 335 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
 
 ---
 
@@ -209,19 +209,29 @@ node scripts/search.mjs "onboarding" --category product --limit 5
 
 ## SpaceDesign 앱 및 MCP
 
+### 오픈소스 영감 MCP
+
+[SpaceZephyr/spacedesign-mcp](https://github.com/SpaceZephyr/spacedesign-mcp)(MIT)를 사용하면 저장소를 클론하지 않아도 Agent가 이 저장소의 818개 사례를 모두 검색하고 전체 해설을 읽을 수 있습니다. Node.js 18 이상만 있으면 어떤 OS에서도 동작하며, 계정이나 API 키가 필요 없습니다.
+
+```bash
+claude mcp add -s user spacedesign-inspiration -- npx -y github:SpaceZephyr/spacedesign-mcp
+```
+
+Cursor, Codex 등 다른 클라이언트 설정은 [설치 가이드](https://github.com/SpaceZephyr/spacedesign-mcp#install)를 참고하세요. 202개 스타일(`DESIGN.md` + 전체 소스)과 프로토타입 제작까지 지원하는 전체 MCP는 SpaceDesign 데스크톱 앱(macOS / Windows)에 내장되어 있습니다.
+
 - 공식 사이트 및 데스크톱 앱: **[https://spacedesign.art/](https://spacedesign.art/)**
 - 온라인 영감 갤러리: **[https://spacedesign.art/inspiration/](https://spacedesign.art/inspiration/)**
-- 115개 스타일 라이브러리: **[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
+- 202개 스타일 라이브러리: **[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
 - MCP 연동 가이드: **[https://spacedesign.art/mcp/](https://spacedesign.art/mcp/)**
 
 ---
 
 ## 이 저장소를 공개한 이유
 
-훌륭한 모션과 인터페이스를 공개적으로 공유해 주신 **332명의 디자이너와 디자인 엔지니어** 분들께 진심으로 감사드립니다. 저는 이 작품들을 수집해 태그를 붙이고 구조화된 해설로 정리했을 뿐입니다.
+훌륭한 모션과 인터페이스를 공개적으로 공유해 주신 **335명의 디자이너와 디자인 엔지니어** 분들께 진심으로 감사드립니다. 저는 이 작품들을 수집해 태그를 붙이고 구조화된 해설로 정리했을 뿐입니다.
 
-여기에 모은 모션과 UI 레퍼런스 덕분에 최근 많은 제품을 완성할 수 있었습니다. AI 시대의 디자인 안목은 결국 좋은 디자인을 에이전트에게 정확하게 설명하는 능력에서 나옵니다. 오픈소스로 공유할 수 있는 778개의 영감 카드, 50개의 Design Skill, 97개의 디자인 도구를 모두 무료로 정리했습니다.
+여기에 모은 모션과 UI 레퍼런스 덕분에 최근 많은 제품을 완성할 수 있었습니다. AI 시대의 디자인 안목은 결국 좋은 디자인을 에이전트에게 정확하게 설명하는 능력에서 나옵니다. 오픈소스로 공유할 수 있는 818개의 영감 카드, 50개의 Design Skill, 97개의 디자인 도구를 모두 무료로 정리했습니다.
 
 ## 크레딧 및 라이선스
 
-모든 원본 작품의 저작권은 원작자에게 있습니다(전체 332명: [catalog/creators.md](catalog/creators.md)). 출처 수정이나 삭제 요청은 Issue 또는 PR로 남겨주세요. 큐레이션 구조, 태그, 해설 및 스크립트는 [MIT License](LICENSE)를 따릅니다.
+모든 원본 작품의 저작권은 원작자에게 있습니다(전체 335명: [catalog/creators.md](catalog/creators.md)). 출처 수정이나 삭제 요청은 Issue 또는 PR로 남겨주세요. 큐레이션 구조, 태그, 해설 및 스크립트는 [MIT License](LICENSE)를 따릅니다.

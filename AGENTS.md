@@ -1,10 +1,10 @@
 # Awesome Design for Agents
 
-This repository is a local-first design reference library containing **778 tagged UI & motion inspirations**, **50 open-source Design Agent Skills**, and **97 Design Engineering Tools**.
+This repository is a local-first design reference library containing **818 tagged UI & motion inspirations**, **50 open-source Design Agent Skills**, and **97 Design Engineering Tools**.
 
 ## How to Search & Use References
 
-1. **Search the lightweight index first** instead of scanning all 778 files:
+1. **Search the lightweight index first** instead of scanning all 818 files:
    ```bash
    node scripts/search.mjs "<keyword>" [--category motion|product|web|branding|3d|illustration|print] [--limit 10]
    ```
@@ -20,4 +20,5 @@ This repository is a local-first design reference library containing **778 tagge
    - `data/tools.json` / `catalog/tools.md` for libraries, motion tools, and references.
 
 4. **Need live MCP access or full style systems?**
-   - See [spacedesign.art/mcp](https://spacedesign.art/mcp/) for live SpaceDesign MCP integration (including 115 full interactive Web & APP `DESIGN.md` style systems).
+   - Connect the open-source inspiration MCP server to search this library without cloning it: `npx -y github:SpaceZephyr/spacedesign-mcp` ([setup](https://github.com/SpaceZephyr/spacedesign-mcp#install)).
+   - See [spacedesign.art/mcp](https://spacedesign.art/mcp/) for live SpaceDesign MCP integration (including 202 full interactive Web & APP `DESIGN.md` style systems).

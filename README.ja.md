@@ -4,7 +4,7 @@
 
 <br/>
 
-[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-778-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-332-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
+[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-818-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-335-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md)
 
@@ -12,7 +12,7 @@
 
 </div>
 
-> **Curated by [spacedesign.art](https://spacedesign.art/)**：HD ループ動画プレビュー、**毎日 20 件以上の新作追加**、**115 セットの Web / APP スタイル（`DESIGN.md` + 完全ソース）**、および **[SpaceDesign MCP](https://spacedesign.art/mcp/)** は公式サイトでご覧いただけます。
+> **Curated by [spacedesign.art](https://spacedesign.art/)**：HD ループ動画プレビュー、**毎日 20 件以上の新作追加**、**202 セットの Web / APP スタイル（`DESIGN.md` + 完全ソース）**、および **[SpaceDesign MCP](https://spacedesign.art/mcp/)** は公式サイトでご覧いただけます。
 
 ---
 
@@ -20,7 +20,7 @@
 
 **APP / Web / Motion / 3D / Branding** ごとに整理しています。各 GIF をクリックすると Markdown 解説と Agent 用プロンプトが開き、「HD動画」から [spacedesign.art](https://spacedesign.art/inspiration/) で高画質再生できます。
 
-### APP・プロダクト UI (118)
+### APP・プロダクト UI (125)
 
 <table>
   <tr>
@@ -45,9 +45,9 @@
   </tr>
 </table>
 
-> このカテゴリの全 118 件を見る：[catalog/product.md](catalog/product.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
+> このカテゴリの全 125 件を見る：[catalog/product.md](catalog/product.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
 
-### Web・インタラクティブサイト (88)
+### Web・インタラクティブサイト (93)
 
 <table>
   <tr>
@@ -72,9 +72,9 @@
   </tr>
 </table>
 
-> このカテゴリの全 88 件を見る：[catalog/web.md](catalog/web.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
+> このカテゴリの全 93 件を見る：[catalog/web.md](catalog/web.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
 
-### Motion・マイクロインタラクション (436)
+### Motion・マイクロインタラクション (449)
 
 <table>
   <tr>
@@ -99,9 +99,9 @@
   </tr>
 </table>
 
-> このカテゴリの全 436 件を見る：[catalog/motion.md](catalog/motion.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
+> このカテゴリの全 449 件を見る：[catalog/motion.md](catalog/motion.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
 
-### 3D・シェーダー (50)
+### 3D・シェーダー (53)
 
 <table>
   <tr>
@@ -126,9 +126,9 @@
   </tr>
 </table>
 
-> このカテゴリの全 50 件を見る：[catalog/3d.md](catalog/3d.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
+> このカテゴリの全 53 件を見る：[catalog/3d.md](catalog/3d.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
 
-### Branding・ビジュアルアイデンティティ (60)
+### Branding・ビジュアルアイデンティティ (69)
 
 <table>
   <tr>
@@ -153,14 +153,14 @@
   </tr>
 </table>
 
-> このカテゴリの全 60 件を見る：[catalog/branding.md](catalog/branding.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
+> このカテゴリの全 69 件を見る：[catalog/branding.md](catalog/branding.md) · [spacedesign.art で動画を見る](https://spacedesign.art/inspiration/)
 
 
 ---
 
 ## すべての作品に「デザイン解説＆プロンプト」付きで学べる
 
-全 **778 件のデザイン** それぞれに「なぜ良く見えるのか」「どんなデザイン手法・実装テクニックが使われているか」「AI Agent に伝えるための日英/中英プロンプト」を収録しており、鑑賞しながら実践的に学べます。
+全 **818 件のデザイン** それぞれに「なぜ良く見えるのか」「どんなデザイン手法・実装テクニックが使われているか」「AI Agent に伝えるための日英/中英プロンプト」を収録しており、鑑賞しながら実践的に学べます。
 
 <p align="center">
   <a href="inspirations/product/519a580167ece2f3.md">
@@ -180,16 +180,16 @@
 
 | カテゴリ | 件数 | カバーギャラリー | ローカルデータ |
 | --- | ---: | --- | --- |
-| **Motion & マイクロインタラクション** | 436 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
-| **APP & プロダクト UI** | 118 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
-| **Web ビジュアル & LP** | 88 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
-| **Branding & アイデンティティ** | 60 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
-| **3D & シェーダー** | 50 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
-| **Illustration** | 18 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
+| **Motion & マイクロインタラクション** | 449 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
+| **APP & プロダクト UI** | 125 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
+| **Web ビジュアル & LP** | 93 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
+| **Branding & アイデンティティ** | 69 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
+| **3D & シェーダー** | 53 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
+| **Illustration** | 21 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
 | **Print & エディトリアル** | 8 | [catalog/print.md](catalog/print.md) | `inspirations/print/` |
 | **Design Agent Skills** | 50 | [catalog/skills.md](catalog/skills.md) | `data/skills.json` |
 | **Design Engineering Tools** | 97 | [catalog/tools.md](catalog/tools.md) | `data/tools.json` |
-| **クリエイター一覧** | 332 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
+| **クリエイター一覧** | 335 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
 
 ---
 
@@ -209,19 +209,29 @@ node scripts/search.mjs "onboarding" --category product --limit 5
 
 ## SpaceDesign アプリ & MCP
 
+### オープンソースのインスピレーション MCP
+
+[SpaceZephyr/spacedesign-mcp](https://github.com/SpaceZephyr/spacedesign-mcp)（MIT）を使うと、リポジトリをクローンしなくても、Agent が本リポジトリの全 818 件を検索し、詳しい解説を読めます。Node.js 18 以上があれば OS を問わず動作し、アカウントや API キーは不要です。
+
+```bash
+claude mcp add -s user spacedesign-inspiration -- npx -y github:SpaceZephyr/spacedesign-mcp
+```
+
+Cursor や Codex などの設定は[セットアップガイド](https://github.com/SpaceZephyr/spacedesign-mcp#install)をご覧ください。202 セットのスタイル（`DESIGN.md` + 全ソース）やプロトタイプ作成まで使える完全版の MCP は、SpaceDesign デスクトップアプリ（macOS / Windows）に内蔵されています。
+
 - 公式サイト・デスクトップアプリ：**[https://spacedesign.art/](https://spacedesign.art/)**
 - オンラインインスピレーション集：**[https://spacedesign.art/inspiration/](https://spacedesign.art/inspiration/)**
-- 115 セットのスタイルライブラリ：**[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
+- 202 セットのスタイルライブラリ：**[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
 - MCP 連携ガイド：**[https://spacedesign.art/mcp/](https://spacedesign.art/mcp/)**
 
 ---
 
 ## このリポジトリを公開した理由
 
-素晴らしいモーションや UI を公開してくださった **332 名のデザイナー・デザインエンジニアの皆さま** に心から感謝いたします。私はそれらの作品を整理し、タグ付けと構造化された解説を加えただけです。
+素晴らしいモーションや UI を公開してくださった **335 名のデザイナー・デザインエンジニアの皆さま** に心から感謝いたします。私はそれらの作品を整理し、タグ付けと構造化された解説を加えただけです。
 
-ここに収録したモーションや UI のリファレンスは、私自身の多くのプロダクト開発を支えてくれました。AI 時代の審美眼とは「優れたデザインを Agent に正確に言語化する力」そのものです。オープンに共有できる 778 件のインスピレーション、50 件の Design Skill、97 件のデザインツールをすべて無料でまとめました。
+ここに収録したモーションや UI のリファレンスは、私自身の多くのプロダクト開発を支えてくれました。AI 時代の審美眼とは「優れたデザインを Agent に正確に言語化する力」そのものです。オープンに共有できる 818 件のインスピレーション、50 件の Design Skill、97 件のデザインツールをすべて無料でまとめました。
 
 ## クレジット・ライセンス
 
-すべてのオリジナル作品の著作権は各制作者に帰属します（全 332 名：[catalog/creators.md](catalog/creators.md)）。修正・削除のご要望は Issue または PR にてご連絡ください。構成・解説・スクリプトは [MIT License](LICENSE) です。
+すべてのオリジナル作品の著作権は各制作者に帰属します（全 335 名：[catalog/creators.md](catalog/creators.md)）。修正・削除のご要望は Issue または PR にてご連絡ください。構成・解説・スクリプトは [MIT License](LICENSE) です。

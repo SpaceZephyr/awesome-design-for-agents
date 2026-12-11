@@ -4,7 +4,7 @@
 
 <br/>
 
-[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-778-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-332-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
+[![SpaceDesign](https://img.shields.io/badge/Live_Gallery_%26_MCP-spacedesign.art-e05a24?style=flat-square)](https://spacedesign.art/) ![Inspirations](https://img.shields.io/badge/Inspirations-818-1f1e1d?style=flat-square) ![Design Skills](https://img.shields.io/badge/Design_Skills-50-3c3a37?style=flat-square) ![Design Tools](https://img.shields.io/badge/Design_Tools-97-2c589c?style=flat-square) ![Creators](https://img.shields.io/badge/Featured_Designers-335-1f7a53?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-6e6b66?style=flat-square)
 
 [English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -12,7 +12,7 @@
 
 </div>
 
-> **由 [spacedesign.art](https://spacedesign.art/) 整理开源**：想在线看全量高清循环视频、**每日 20+ 新设计持续上新**、**115 套完整网页与多页 APP 风格源码（`DESIGN.md` + 源码）**，以及一键接入 **[SpaceDesign MCP](https://spacedesign.art/mcp/)**，欢迎直接访问 **[spacedesign.art](https://spacedesign.art/)**。
+> **由 [spacedesign.art](https://spacedesign.art/) 整理开源**：想在线看全量高清循环视频、**每日 20+ 新设计持续上新**、**202 套完整网页与多页 APP 风格源码（`DESIGN.md` + 源码）**，以及一键接入 **[SpaceDesign MCP](https://spacedesign.art/mcp/)**，欢迎直接访问 **[spacedesign.art](https://spacedesign.art/)**。
 
 ---
 
@@ -20,7 +20,7 @@
 
 按 **APP / Web / 动效 / 3D / 品牌** 清晰分类，点击任意动图可查看完整的本地 Markdown 设计解读与中英文 Agent 提示词，点击「高清视频」可前往 [spacedesign.art](https://spacedesign.art/inspiration/) 在线体验。
 
-### APP / 产品界面 (118)
+### APP / 产品界面 (125)
 
 <table>
   <tr>
@@ -45,9 +45,9 @@
   </tr>
 </table>
 
-> 查看该分类全部 118 个素材：[catalog/product.md](catalog/product.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
+> 查看该分类全部 125 个素材：[catalog/product.md](catalog/product.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
 
-### Web / 网页与交互官网 (88)
+### Web / 网页与交互官网 (93)
 
 <table>
   <tr>
@@ -72,9 +72,9 @@
   </tr>
 </table>
 
-> 查看该分类全部 88 个素材：[catalog/web.md](catalog/web.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
+> 查看该分类全部 93 个素材：[catalog/web.md](catalog/web.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
 
-### Motion / 动效与微交互 (436)
+### Motion / 动效与微交互 (449)
 
 <table>
   <tr>
@@ -99,9 +99,9 @@
   </tr>
 </table>
 
-> 查看该分类全部 436 个素材：[catalog/motion.md](catalog/motion.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
+> 查看该分类全部 449 个素材：[catalog/motion.md](catalog/motion.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
 
-### 3D / 立体与着色器 (50)
+### 3D / 立体与着色器 (53)
 
 <table>
   <tr>
@@ -126,9 +126,9 @@
   </tr>
 </table>
 
-> 查看该分类全部 50 个素材：[catalog/3d.md](catalog/3d.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
+> 查看该分类全部 53 个素材：[catalog/3d.md](catalog/3d.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
 
-### Branding / 品牌与视觉识别 (60)
+### Branding / 品牌与视觉识别 (69)
 
 <table>
   <tr>
@@ -153,14 +153,14 @@
   </tr>
 </table>
 
-> 查看该分类全部 60 个素材：[catalog/branding.md](catalog/branding.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
+> 查看该分类全部 69 个素材：[catalog/branding.md](catalog/branding.md) · [去 spacedesign.art 看全量高清视频](https://spacedesign.art/inspiration/)
 
 
 ---
 
 ## 每个设计都配有「设计解读与提示词」，方便学习
 
-本仓库里的 **778 个设计** 都可以直接打开看和系统学习，每一张卡片都帮你把「为什么好看、用了什么设计方法、怎么写提示词让 AI 复刻」拆得明明白白。
+本仓库里的 **818 个设计** 都可以直接打开看和系统学习，每一张卡片都帮你把「为什么好看、用了什么设计方法、怎么写提示词让 AI 复刻」拆得明明白白。
 
 <p align="center">
   <a href="inspirations/product/519a580167ece2f3.md">
@@ -181,20 +181,20 @@
 
 ## 完整目录导航
 
-全量 **925 份开源设计资源** 已按分类整理好可视化封面页与本地 JSON 索引，方便收藏和检索：
+全量 **965 份开源设计资源** 已按分类整理好可视化封面页与本地 JSON 索引，方便收藏和检索：
 
 | 分类 | 数量 | 封面画廊目录 | 本地文件目录 |
 | --- | ---: | --- | --- |
-| **动效与微交互（Motion）** | 436 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
-| **APP / 产品界面（Product）** | 118 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
-| **网页视觉与官网（Web）** | 88 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
-| **品牌与视觉识别（Branding）** | 60 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
-| **3D 与着色器（3D）** | 50 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
-| **插画（Illustration）** | 18 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
+| **动效与微交互（Motion）** | 449 | [catalog/motion.md](catalog/motion.md) | `inspirations/motion/` |
+| **APP / 产品界面（Product）** | 125 | [catalog/product.md](catalog/product.md) | `inspirations/product/` |
+| **网页视觉与官网（Web）** | 93 | [catalog/web.md](catalog/web.md) | `inspirations/web/` |
+| **品牌与视觉识别（Branding）** | 69 | [catalog/branding.md](catalog/branding.md) | `inspirations/branding/` |
+| **3D 与着色器（3D）** | 53 | [catalog/3d.md](catalog/3d.md) | `inspirations/3d/` |
+| **插画（Illustration）** | 21 | [catalog/illustration.md](catalog/illustration.md) | `inspirations/illustration/` |
 | **平面与排版（Print）** | 8 | [catalog/print.md](catalog/print.md) | `inspirations/print/` |
 | **开源设计 Agent Skill** | 50 | [catalog/skills.md](catalog/skills.md) | `data/skills.json` |
 | **设计工程工具导航** | 97 | [catalog/tools.md](catalog/tools.md) | `data/tools.json` |
-| **332 位原作者致谢墙** | 332 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
+| **335 位原作者致谢墙** | 335 | [catalog/creators.md](catalog/creators.md) | `data/index.json` |
 
 ---
 
@@ -227,32 +227,62 @@ node scripts/search.mjs "emilkowalski"
 
 ## SpaceDesign 客户端与 MCP
 
-本仓库里的 925 份灵感解读、Skill 与工具全部永久免费开源。如果你希望在日常做产品时更高效地调用设计资产，欢迎访问 **[spacedesign.art](https://spacedesign.art/)**：
+本仓库里的 965 份灵感解读、Skill 与工具全部永久免费开源。下面两个 MCP 服务可以把它们接进 Claude Code、Cursor、Codex 等 Agent。
+
+### 开源的灵感库 MCP
+
+[SpaceZephyr/spacedesign-mcp](https://github.com/SpaceZephyr/spacedesign-mcp)（MIT）让 Agent 不用克隆仓库，就能搜索本仓库全部 818 个案例并读取完整解读。任何装了 Node.js 18+ 的电脑都能用，不需要账号或 API Key。
+
+```bash
+claude mcp add -s user spacedesign-inspiration -- npx -y github:SpaceZephyr/spacedesign-mcp
+```
+
+Cursor、Codex 等其他客户端的配置见[安装说明](https://github.com/SpaceZephyr/spacedesign-mcp#install)。
+
+### SpaceDesign 客户端内置的完整 MCP
+
+如果你希望在日常做产品时更高效地调用设计资产，[SpaceDesign](https://spacedesign.art/) 桌面客户端（macOS 14+、Windows 10 / 11）提供 202 套网页与多页 APP 风格（`DESIGN.md` + 完整源码）、每日上新的灵感，以及内置的 MCP 服务。Agent 可以读取风格源码，一句话按这个风格做原型、写 PRD。
+
+安装客户端后，在左下角「Agent」里点你用的 Agent 旁边的「连接」即可。手动接入 Claude Code：
+
+```bash
+# macOS
+claude mcp add -s user spacedesign -- /Applications/SpaceDesign.app/Contents/MacOS/SpaceDesign --mcp
+```
+
+```powershell
+# Windows（PowerShell）
+claude mcp add -s user spacedesign -- "$env:LOCALAPPDATA\Programs\SpaceDesign\SpaceDesign.exe" --mcp
+```
+
+其他客户端的配置见 [spacedesign.art/mcp](https://spacedesign.art/mcp/)。免费版可以搜索两个库、读取每份 `DESIGN.md` 和设计解读的前半部分，并试做一个设计和一份 PRD；[Pro 激活码](https://spacedesign.art/mcp/)解锁完整风格源码、完整解读和不限次数的设计。
 
 | 能力对比 | 本开源仓库 | [spacedesign.art](https://spacedesign.art/)（官网 / 客户端 / MCP） |
 | --- | --- | --- |
-| 778 个灵感素材与双语解读 | 免费开源（Markdown + JSON） | 免费浏览（高清循环视频 + 桌面工作台） |
+| 818 个灵感素材与双语解读 | 免费开源（Markdown + JSON） | 免费浏览（高清循环视频 + 桌面工作台） |
+| MCP 接入 | 开源灵感库 MCP | 完整 MCP（16 个工具） |
 | 50 个开源 Skill 与 97 个工具 | 免费开源 | 免费浏览 |
 | 每日 20+ 张新设计持续更新 | 定期同步 | 每日实时自动上新 |
-| 115 套网页与多页 APP 风格源码（`DESIGN.md` + 完整源码） | 仅外链 | 完整源码 + 实时预览 + MCP 直连 |
+| 202 套网页与多页 APP 风格源码（`DESIGN.md` + 完整源码） | 仅外链 | 完整源码 + 实时预览 + MCP 直连 |
 | 提取任意网页/截图风格、画原型、写需求文档推飞书 | 本地手动 | macOS / Windows 一站式设计工作台 |
 
 - 官网与客户端下载：**[https://spacedesign.art/](https://spacedesign.art/)**
 - 在线灵感库：**[https://spacedesign.art/inspiration/](https://spacedesign.art/inspiration/)**
-- 115 套风格库：**[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
+- 202 套风格库：**[https://spacedesign.art/styles/](https://spacedesign.art/styles/)**
 - 一分钟接入 MCP：**[https://spacedesign.art/mcp/](https://spacedesign.art/mcp/)**
+- 第一次听说 `DESIGN.md`？看 **[DESIGN.md 是什么](https://spacedesign.art/design-md/)**：格式说明、空白模板和接入方法
 
 ---
 
 ## 为什么开源这个仓库
 
-首先特别感谢这 **332 位优秀设计师和设计工程师** 的公开分享，我只是把这些零散的好作品做了收集、打标签和结构化整理。
+首先特别感谢这 **335 位优秀设计师和设计工程师** 的公开分享，我只是把这些零散的好作品做了收集、打标签和结构化整理。
 
 这些动效和交互参考帮我做出了很多产品，我现在做产品基本都是按这种方式打造的：做界面前先找到真正有质感的设计参考，搞明白它好在哪里、动效节奏和留白怎么处理，再交给 AI Agent 去实现。
 
 很多朋友问怎么提升审美，其实对 AI 时代的产品经理和开发者来说，提升审美很大程度上就是提升「把好设计准确描述给 Agent 的能力」。所以我把能开源的素材全部整理进了这个 GitHub 仓库：
 
-- **778 个灵感素材**：涵盖动效微交互、产品界面、网页视觉、品牌、3D、插画与平面，每一个都打了中英双语标签，附带设计亮点拆解、避坑提醒、中英设计词汇表，以及可直接复制给 Agent 的中英文提示词。
+- **818 个灵感素材**：涵盖动效微交互、产品界面、网页视觉、品牌、3D、插画与平面，每一个都打了中英双语标签，附带设计亮点拆解、避坑提醒、中英设计词汇表，以及可直接复制给 Agent 的中英文提示词。
 - **50 个开源 Design Skill**：覆盖视觉风格、动效工程、无障碍与排版审查。
 - **97 个设计工程工具**：组件库、动效、3D、录屏与 AI 编程常用利器。
 
@@ -260,6 +290,6 @@ node scripts/search.mjs "emilkowalski"
 
 ## 致谢与版权说明
 
-本仓库收录的所有原始动效、界面截图与视觉作品版权均归原作者所有。每一张卡片均完整保留原作者署名与原帖链接，全部 **332 位设计师名单** 见 [catalog/creators.md](catalog/creators.md)。如果你是收录作品的原作者，需要补充署名链接或希望下架某条记录，欢迎随时提交 Issue 或 PR，我们会第一时间处理。
+本仓库收录的所有原始动效、界面截图与视觉作品版权均归原作者所有。每一张卡片均完整保留原作者署名与原帖链接，全部 **335 位设计师名单** 见 [catalog/creators.md](catalog/creators.md)。如果你是收录作品的原作者，需要补充署名链接或希望下架某条记录，欢迎随时提交 Issue 或 PR，我们会第一时间处理。
 
 本仓库的整理结构、双语标签、设计解读文本、JSON 索引与检索脚本基于 [MIT License](LICENSE) 开源。
