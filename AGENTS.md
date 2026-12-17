@@ -19,6 +19,9 @@ This repository is a local-first design reference library containing **818 tagge
    - `data/skills.json` / `catalog/skills.md` for open-source design engineering skills.
    - `data/tools.json` / `catalog/tools.md` for libraries, motion tools, and references.
 
-4. **Need live MCP access or full style systems?**
+4. **Use the SpaceDesign design skills**:
+   - `spacedesign-skill/` holds six skills (find references, design a prototype, fork a page, doc template, write a PRD, design review). Each folder has a `SKILL.md` and `references/sources.md`, which explains how to fall back to this repo when the SpaceDesign app or Pro is not available.
+
+5. **Need live MCP access or full style systems?**
    - Connect the open-source inspiration MCP server to search this library without cloning it: `npx -y github:SpaceZephyr/spacedesign-mcp` ([setup](https://github.com/SpaceZephyr/spacedesign-mcp#install)).
    - See [spacedesign.art/mcp](https://spacedesign.art/mcp/) for live SpaceDesign MCP integration (including 202 full interactive Web & APP `DESIGN.md` style systems).

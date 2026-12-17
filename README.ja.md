@@ -209,6 +209,16 @@ node scripts/search.mjs "onboarding" --category product --limit 5
 
 ## SpaceDesign アプリ & MCP
 
+### SpaceDesign デザイン Skill
+
+[spacedesign-skill/](spacedesign-skill/) に 6 つのデザイン Skill があります：参考探し、プロトタイプ作成、ページの複製、ドキュメントテンプレート、PRD 作成、デザインレビュー。SpaceDesign アプリなしでもこのリポジトリの事例で使えます。アプリと Pro があれば全スタイルと完全な解説を使えます。
+
+```bash
+npx skills add SpaceZephyr/awesome-design-for-agents -g -y
+```
+
+MCP の接続は [INSTALL.md](spacedesign-skill/INSTALL.md) を参照してください。Agent に渡してもインストールできます。
+
 ### オープンソースのインスピレーション MCP
 
 [SpaceZephyr/spacedesign-mcp](https://github.com/SpaceZephyr/spacedesign-mcp)（MIT）を使うと、リポジトリをクローンしなくても、Agent が本リポジトリの全 818 件を検索し、詳しい解説を読めます。Node.js 18 以上があれば OS を問わず動作し、アカウントや API キーは不要です。

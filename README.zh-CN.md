@@ -229,6 +229,16 @@ node scripts/search.mjs "emilkowalski"
 
 本仓库里的 965 份灵感解读、Skill 与工具全部永久免费开源。下面两个 MCP 服务可以把它们接进 Claude Code、Cursor、Codex 等 Agent。
 
+### SpaceDesign 设计 Skill
+
+[spacedesign-skill/](spacedesign-skill/) 里有 6 个设计 Skill：找参考、画设计、复刻页面、文档模板、写需求文档、设计走查。不装 SpaceDesign 也能用，案例来自本仓库；装好 SpaceDesign 并开通 Pro 可用全部风格和完整解读。
+
+```bash
+npx skills add SpaceZephyr/awesome-design-for-agents -g -y
+```
+
+再按 [INSTALL.md](spacedesign-skill/INSTALL.md) 接好 MCP，也可以把这份说明直接交给 Agent 去装。
+
 ### 开源的灵感库 MCP
 
 [SpaceZephyr/spacedesign-mcp](https://github.com/SpaceZephyr/spacedesign-mcp)（MIT）让 Agent 不用克隆仓库，就能搜索本仓库全部 818 个案例并读取完整解读。任何装了 Node.js 18+ 的电脑都能用，不需要账号或 API Key。

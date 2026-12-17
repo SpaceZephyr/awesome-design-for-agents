@@ -229,6 +229,16 @@ node scripts/search.mjs "液态玻璃"
 
 Everything in this GitHub repository is free and open-source. Two MCP servers bring it into Claude Code, Cursor, Codex and other agents.
 
+### SpaceDesign Design Skills
+
+[spacedesign-skill/](spacedesign-skill/) holds six design skills: find references, design a prototype, fork a page, doc template, write a PRD and design review. They work without the SpaceDesign app, using this repo's library; with the app and Pro they use every style and full breakdown.
+
+```bash
+npx skills add SpaceZephyr/awesome-design-for-agents -g -y
+```
+
+Then connect the MCP servers with [INSTALL.md](spacedesign-skill/INSTALL.md), or hand that file to your agent.
+
 ### Open-Source Inspiration MCP Server
 
 [SpaceZephyr/spacedesign-mcp](https://github.com/SpaceZephyr/spacedesign-mcp) (MIT) lets your agent search all 818 cases in this repository and read each full breakdown without cloning it. It runs on any OS with Node.js 18+ and needs no account or API key.
