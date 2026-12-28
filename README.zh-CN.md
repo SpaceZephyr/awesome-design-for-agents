@@ -181,7 +181,7 @@
 
 ## 完整目录导航
 
-全量 **965 份开源设计资源** 已按分类整理好可视化封面页与本地 JSON 索引，方便收藏和检索：
+全量 **965 份设计参考、Skill 与工具** 已按分类整理好可视化封面页与本地 JSON 索引，方便收藏和检索：
 
 | 分类 | 数量 | 封面画廊目录 | 本地文件目录 |
 | --- | ---: | --- | --- |
@@ -227,7 +227,7 @@ node scripts/search.mjs "emilkowalski"
 
 ## SpaceDesign 客户端与 MCP
 
-本仓库里的 965 份灵感解读、Skill 与工具全部永久免费开源。下面两个 MCP 服务可以把它们接进 Claude Code、Cursor、Codex 等 Agent。
+本仓库的索引、标签、解读和脚本以 MIT 开源。收录的设计作品版权归原作者，只作参考，不在开源范围内。下面两个 MCP 服务可以把它们接进 Claude Code、Cursor、Codex 等 Agent。
 
 ### SpaceDesign 设计 Skill
 
@@ -265,11 +265,11 @@ claude mcp add -s user spacedesign -- /Applications/SpaceDesign.app/Contents/Mac
 claude mcp add -s user spacedesign -- "$env:LOCALAPPDATA\Programs\SpaceDesign\SpaceDesign.exe" --mcp
 ```
 
-其他客户端的配置见 [spacedesign.art/mcp](https://spacedesign.art/mcp/)。免费版可以搜索两个库、读取每份 `DESIGN.md` 和设计解读的前半部分，并试做一个设计和一份 PRD；[Pro 激活码](https://spacedesign.art/mcp/)解锁完整风格源码、完整解读和不限次数的设计。
+其他客户端的配置见 [spacedesign.art/mcp](https://spacedesign.art/mcp/)。免费版可以搜索两个库、读取全部灵感解读和每份 `DESIGN.md` 的前半部分，并试做一个设计和一份 PRD；[Pro 激活码](https://spacedesign.art/mcp/)解锁完整风格源码和不限次数的设计。
 
 | 能力对比 | 本开源仓库 | [spacedesign.art](https://spacedesign.art/)（官网 / 客户端 / MCP） |
 | --- | --- | --- |
-| 818 个灵感素材与双语解读 | 免费开源（Markdown + JSON） | 免费浏览（高清循环视频 + 桌面工作台） |
+| 818 个灵感索引与双语解读 | 索引和解读开源，作品仅供参考（Markdown + JSON） | 免费浏览（高清循环视频 + 桌面工作台） |
 | MCP 接入 | 开源灵感库 MCP | 完整 MCP（16 个工具） |
 | 50 个开源 Skill 与 97 个工具 | 免费开源 | 免费浏览 |
 | 每日 20+ 张新设计持续更新 | 定期同步 | 每日实时自动上新 |
@@ -302,4 +302,4 @@ claude mcp add -s user spacedesign -- "$env:LOCALAPPDATA\Programs\SpaceDesign\Sp
 
 本仓库收录的所有原始动效、界面截图与视觉作品版权均归原作者所有。每一张卡片均完整保留原作者署名与原帖链接，全部 **335 位设计师名单** 见 [catalog/creators.md](catalog/creators.md)。如果你是收录作品的原作者，需要补充署名链接或希望下架某条记录，欢迎随时提交 Issue 或 PR，我们会第一时间处理。
 
-本仓库的整理结构、双语标签、设计解读文本、JSON 索引与检索脚本基于 [MIT License](LICENSE) 开源。
+本仓库的整理结构、双语标签、设计解读文本、JSON 索引与检索脚本基于 [MIT License](LICENSE) 开源。该许可不包含第三方的图片、动图、视频和所链接的作品，见 [NOTICE](NOTICE)。

@@ -181,7 +181,7 @@ Each card includes four structured learning modules:
 
 ## Full Catalog
 
-All **965 open-source design resources** organized into browsable cover galleries and machine-readable local JSON indexes:
+All **965 design references, skills and tools** organized into browsable cover galleries and machine-readable local JSON indexes:
 
 | Category | Count | Visual Cover Gallery | Local Data |
 | --- | ---: | --- | --- |
@@ -227,7 +227,7 @@ node scripts/search.mjs "液态玻璃"
 
 ## SpaceDesign Full Workbench & MCP
 
-Everything in this GitHub repository is free and open-source. Two MCP servers bring it into Claude Code, Cursor, Codex and other agents.
+The index, tags, breakdowns and scripts in this repository are open source under MIT. The showcased works are not. They belong to their creators and are shown for reference only. Two MCP servers bring this library into Claude Code, Cursor, Codex and other agents.
 
 ### SpaceDesign Design Skills
 
@@ -311,11 +311,11 @@ On Windows, use `'C:\Users\YourName\AppData\Local\Programs\SpaceDesign\SpaceDesi
 
 > Find a few scroll storytelling cases in the SpaceDesign inspiration library, then build our landing page in the A24 Indie Film Gallery style.
 
-Free: search both libraries, read the first half of each `DESIGN.md` and inspiration breakdown, and try one design and one PRD. A [Pro license key](https://spacedesign.art/mcp/) unlocks full style source, full breakdowns and unlimited designs on one device.
+Free: search both libraries, read every inspiration breakdown and the first half of each `DESIGN.md`, and try one design and one PRD. A [Pro license key](https://spacedesign.art/mcp/) unlocks full style source and unlimited designs on one device.
 
 | Capability | This Open-Source Repo | [spacedesign.art](https://spacedesign.art/) (App & MCP) |
 | --- | --- | --- |
-| 818 Tagged Inspirations + Bilingual Breakdowns | Free (Markdown + JSON) | Free (HD Looping Video + Desktop Preview) |
+| 818 Tagged Inspirations + Bilingual Breakdowns | Index and breakdowns, reference only (Markdown + JSON) | Free (HD Looping Video + Desktop Preview) |
 | MCP Server | Open-source inspiration server | Full server with 16 tools |
 | 50 Design Skills & 97 Tools | Free | Free |
 | Daily 20+ New Design Cards | Periodic Sync | Real-Time Daily Updates |
@@ -348,4 +348,4 @@ Many people ask how to improve design taste in the AI era. For product managers 
 
 All original animations, screenshots, and visual artworks belong exclusively to their respective creators. Every card credits the author and links back to the original post. See all **335 featured designers** in [catalog/creators.md](catalog/creators.md). If you are a creator and would like attribution updated or an item removed, please open an issue or PR.
 
-The curation taxonomy, bilingual tags, design breakdowns, JSON indexes, and search scripts are released under the [MIT License](LICENSE).
+The curation taxonomy, bilingual tags, design breakdowns, JSON indexes, and search scripts are released under the [MIT License](LICENSE). The license does not cover third-party images, GIFs, videos or linked works. See [NOTICE](NOTICE).

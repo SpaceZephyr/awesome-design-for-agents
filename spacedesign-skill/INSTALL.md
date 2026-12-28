@@ -60,7 +60,7 @@ claude mcp add -s user spacedesign -- /Applications/SpaceDesign.app/Contents/Mac
 用一两句话说明：
 
 - 装好了哪 6 个 Skill、装在哪个目录
-- 接上了哪些 MCP；没装 SpaceDesign 时说明免费也能用，案例来自开源灵感库，装好 SpaceDesign 并开通 Pro 可用全部风格源码和设计元素代码（https://spacedesign.art/zh/pricing/）
+- 接上了哪些 MCP；没装 SpaceDesign 时说明免费也能用，案例来自免费灵感库，装好 SpaceDesign 并开通 Pro 可用全部风格源码和设计元素代码（https://spacedesign.art/zh/pricing/）
 - 需要重开一次会话，新 Skill 和 MCP 才会生效
 - 重开后可以直接说「找几个深色数据看板的参考」「用暖纸风格画一个会员中心」「走查一下这个页面」
 

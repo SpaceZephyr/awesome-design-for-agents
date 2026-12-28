@@ -244,4 +244,4 @@ Cursor や Codex などの設定は[セットアップガイド](https://github.
 
 ## クレジット・ライセンス
 
-すべてのオリジナル作品の著作権は各制作者に帰属します（全 335 名：[catalog/creators.md](catalog/creators.md)）。修正・削除のご要望は Issue または PR にてご連絡ください。構成・解説・スクリプトは [MIT License](LICENSE) です。
+すべてのオリジナル作品の著作権は各制作者に帰属します（全 335 名：[catalog/creators.md](catalog/creators.md)）。修正・削除のご要望は Issue または PR にてご連絡ください。構成・解説・スクリプトは [MIT License](LICENSE) です。第三者の画像・GIF・動画・リンク先の作品は対象外で、参考目的でのみ掲載しています（[NOTICE](NOTICE)）。

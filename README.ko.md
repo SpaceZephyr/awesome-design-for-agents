@@ -244,4 +244,4 @@ Cursor, Codex 등 다른 클라이언트 설정은 [설치 가이드](https://gi
 
 ## 크레딧 및 라이선스
 
-모든 원본 작품의 저작권은 원작자에게 있습니다(전체 335명: [catalog/creators.md](catalog/creators.md)). 출처 수정이나 삭제 요청은 Issue 또는 PR로 남겨주세요. 큐레이션 구조, 태그, 해설 및 스크립트는 [MIT License](LICENSE)를 따릅니다.
+모든 원본 작품의 저작권은 원작자에게 있습니다(전체 335명: [catalog/creators.md](catalog/creators.md)). 출처 수정이나 삭제 요청은 Issue 또는 PR로 남겨주세요. 큐레이션 구조, 태그, 해설 및 스크립트는 [MIT License](LICENSE)를 따릅니다. 제3자의 이미지, GIF, 영상 및 링크된 작품은 이 라이선스에 포함되지 않으며 참고용으로만 제공됩니다([NOTICE](NOTICE)).
